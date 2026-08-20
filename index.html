@@ -1,0 +1,2357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PeerUp</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F1F0FB; --panel:#FFFFFF; --ink:#1F2A44; --ink-soft:#666F91; --line:#E7E4F6;
+    --accent:#6A4CFF; --accent-2:#A78BFA; --accent-soft:#EFEBFF;
+    --teal:#4CC9A0; --teal-soft:#E4F7EF;
+    --blue:#7EC8FF; --blue-soft:#EAF6FF;
+    --amber:#FFD166; --amber-soft:#FFF6DD; --amber-ink:#8A5A00;
+    --red:#FF6B6B; --red-soft:#FFEAEA;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; font-size:15px; line-height:1.5; }
+  h1,h2,h3{ font-family:'Fraunces',serif; font-weight:600; margin:0; letter-spacing:-0.01em;}
+  .app{ max-width:1180px; margin:0 auto; padding:24px 20px 60px;}
+  button{ font-family:'Inter',sans-serif; }
+
+  .topbar{ display:flex; align-items:center; justify-content:space-between; margin-bottom:22px; gap:16px; flex-wrap:wrap; }
+  .brand{ display:flex; align-items:center; gap:10px;}
+  .brand-mark{ width:36px; height:36px; flex-shrink:0; display:flex; align-items:center; justify-content:center;}
+  .brand-name{ font-family:'Fraunces',serif; font-size:20px; font-weight:700;}
+  .brand-name b{ color:var(--accent); font-weight:700; }
+
+  .student-picker{ display:flex; align-items:center; gap:8px; }
+  select.picker{
+    border:1px solid var(--line); border-radius:9px; padding:8px 12px; font-family:'Inter',sans-serif; font-weight:600;
+    font-size:13.5px; background:#fff; color:var(--ink); cursor:pointer;
+  }
+  .icon-btn{ border:1px solid var(--line); background:#fff; border-radius:9px; width:34px; height:34px; font-size:16px; cursor:pointer; color:var(--accent); font-weight:700; }
+  .icon-btn.danger-ish{ color:var(--red); }
+  .kebab-wrap{ position:relative; flex-shrink:0; }
+  .kebab-btn{ border:none; background:none; cursor:pointer; color:var(--ink-soft); font-size:16px; padding:2px 6px; border-radius:6px; line-height:1; }
+  .kebab-btn:hover{ background:var(--line); }
+  .kebab-menu{ position:absolute; right:0; top:100%; margin-top:2px; background:#fff; border:1px solid var(--line); border-radius:9px;
+    box-shadow:0 8px 20px rgba(31,42,68,.14); z-index:20; min-width:130px; overflow:hidden; display:none; }
+  .kebab-menu button{ display:block; width:100%; text-align:left; padding:9px 14px; border:none; background:none; font-size:13px; cursor:pointer; color:var(--ink); }
+  .kebab-menu button:hover{ background:var(--accent-soft); }
+  .kebab-menu button.danger{ color:var(--red); }
+  .kebab-menu.open{ display:block; }
+
+  .layout{ display:grid; grid-template-columns:200px 1fr; gap:20px; }
+  @media (max-width:820px){ .layout{ grid-template-columns:1fr; } .tabs{ flex-direction:row; overflow-x:auto; } }
+  .tabs{ display:flex; flex-direction:column; gap:4px; }
+  .tabs button{ text-align:left; border:none; background:transparent; padding:10px 14px; border-radius:10px; font-size:14px; font-weight:500; color:var(--ink-soft); cursor:pointer; white-space:nowrap; font-family:'Inter',sans-serif;}
+  .tabs button.active{ background:var(--accent-soft); color:var(--accent); font-weight:700; }
+
+  .panel{ background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:22px 24px; margin-bottom:16px;}
+  .grid2{ display:grid; grid-template-columns:1.4fr 1fr; gap:16px; }
+  @media (max-width:820px){ .grid2{ grid-template-columns:1fr; } }
+
+  .eyebrow{ font-size:11.5px; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-soft); font-weight:700; margin-bottom:6px;}
+  label{ display:block; font-size:12.5px; font-weight:600; color:var(--ink-soft); margin:12px 0 5px;}
+  input[type=text], input[type=date], input[type=time], input[type=email], input[type=password], textarea, select{
+    width:100%; border:1px solid var(--line); border-radius:9px; padding:9px 11px; font-family:'Inter',sans-serif; font-size:14px; color:var(--ink); background:#fff;}
+  textarea{ resize:vertical; min-height:60px; }
+  .row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .row3{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; }
+  @media (max-width:600px){ .row3{ grid-template-columns:1fr; } }
+
+  .filebox{ border:1.5px dashed var(--line); border-radius:10px; padding:14px; text-align:center; margin-top:6px; cursor:pointer; background:#FAFAFD; }
+  .filebox:hover{ border-color:var(--accent); }
+  .filebox input{ display:none; }
+  .filebox .fname{ font-size:12.5px; color:var(--accent); font-weight:700; margin-top:4px; }
+
+  button.btn{ border:none; border-radius:10px; padding:10px 16px; font-weight:700; font-size:13.5px; cursor:pointer; background:var(--accent); color:#fff; margin-top:14px; font-family:'Inter',sans-serif;}
+  button.btn:hover{ background:#5A3CE8; }
+  button.btn.ghost{ background:transparent; color:var(--accent); border:1px solid var(--accent-soft); }
+  button.btn.small{ padding:6px 12px; font-size:12.5px; margin-top:0; }
+  button.btn.wide{ width:100%; }
+
+  .pill{ display:inline-block; padding:3px 10px; border-radius:999px; font-size:11.5px; font-weight:700; }
+  .pill.green{ background:var(--teal-soft); color:#1E7A57; }
+  .pill.amber{ background:var(--amber-soft); color:var(--amber-ink); }
+  .pill.red{ background:var(--red-soft); color:#C23B3B; }
+  .pill.grey{ background:#EEF0F6; color:var(--ink-soft); }
+  .pill.blue{ background:var(--blue-soft); color:#2A6DA0; }
+  .dot{ width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .dot.green{ background:var(--teal); } .dot.amber{ background:var(--amber); } .dot.red{ background:var(--red); }
+
+  .card-list .item{ padding:14px 0; border-top:1px solid var(--line); }
+  .card-list .item:first-child{ border-top:none; }
+  .item-title{ font-weight:700; font-size:14.5px; }
+  .item-meta{ font-size:12.5px; color:var(--ink-soft); margin-top:2px; }
+  .item-body{ font-size:13.5px; color:var(--ink); margin-top:6px; white-space:pre-wrap; }
+  .flex-between{ display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  .empty{ color:var(--ink-soft); font-size:13.5px; padding:10px 0; }
+  .save-msg{ font-size:12px; color:var(--teal); margin-top:8px; height:14px; }
+  .helptext{ font-size:12px; color:var(--ink-soft); margin-top:4px; }
+  .filelink{ color:var(--accent); font-weight:700; font-size:12.5px; text-decoration:none; display:inline-block; margin-top:6px; }
+  .photo-thumb{ max-width:200px; border-radius:9px; margin-top:8px; display:block; border:1px solid var(--line); }
+  .pdf-viewer{
+    margin-top:8px; border:1px solid var(--line); border-radius:10px; background:#fff; max-height:420px;
+    overflow-y:auto; padding:8px;
+  }
+  .pdf-viewer-loading{ padding:30px 10px; text-align:center; color:var(--ink-soft); font-size:13px; }
+
+  .semweek-track{ display:flex; gap:3px; margin-top:14px; }
+  .semweek{ flex:1; height:34px; border-radius:5px; background:#EEF0F6; position:relative; }
+  .semweek.rda{ background:var(--accent-soft); }
+  .semweek.now{ outline:2px solid var(--accent); outline-offset:1px; }
+  .semweek span{ position:absolute; bottom:-18px; left:50%; transform:translateX(-50%); font-size:9.5px; color:var(--ink-soft); }
+  .block-label{ font-size:11.5px; color:var(--ink-soft); margin-top:24px; font-weight:600; }
+  .plan-block{ border-top:1px solid var(--line); padding:14px 0; }
+  .plan-block:first-child{ border-top:none; }
+  .plan-block-label{ font-weight:700; font-size:13.5px; margin-bottom:4px; }
+
+  /* ---- AUTH (login / register / mentor) ---- */
+  .auth-outer{ min-height:calc(100vh - 40px); display:flex; align-items:center; justify-content:center; padding:20px 12px; }
+  .auth-card{ width:100%; max-width:980px; background:var(--panel); border-radius:24px; overflow:hidden; box-shadow:0 20px 60px rgba(31,42,68,.10); display:grid; grid-template-columns:1fr 1fr; }
+  @media (max-width:760px){ .auth-card{ grid-template-columns:1fr; max-width:440px; } .auth-illust{ display:none; } }
+  @media (max-width:600px){
+    .row{ grid-template-columns:1fr; }
+    .app{ padding:14px 12px 40px; }
+    .classroom-banner{ padding:20px 16px; }
+    .classroom-banner h2{ font-size:21px; }
+    .topbar{ gap:10px; }
+    .brand-name{ font-size:17px; }
+    .student-picker{ flex-wrap:wrap; gap:6px; }
+    select.picker{ max-width:150px; }
+    .s-tabs button{ font-size:12px; padding:9px 6px; }
+    .panel{ padding:16px 14px; }
+    .kebab-menu{ right:auto; left:0; min-width:120px; }
+  }
+  .auth-illust{ background:linear-gradient(160deg,#EFEBFF,#E4DDFF); position:relative; padding:44px 36px; display:flex; flex-direction:column; justify-content:center; overflow:hidden; }
+  .auth-illust h2{ font-size:32px; line-height:1.15; margin-bottom:6px; color:var(--ink); }
+  .auth-illust p{ color:var(--ink-soft); font-size:14px; max-width:280px; }
+  .auth-illust .art{ margin-top:26px; }
+  .sparkle{ position:absolute; color:var(--accent-2); opacity:.7; }
+  .blob{ position:absolute; border-radius:50%; background:rgba(106,76,255,.10); }
+  .auth-photo-wrap{ width:100%; max-width:300px; aspect-ratio:1/1; border-radius:18px; overflow:hidden; margin-top:22px; box-shadow:0 16px 34px rgba(31,42,68,.14); }
+  .auth-photo{ width:100%; height:100%; object-fit:cover; object-position:50% 32%; transform:scale(1.32); display:block; }
+
+  .auth-form{ padding:46px 42px; display:flex; flex-direction:column; justify-content:center; }
+  .auth-logo{ display:flex; align-items:center; gap:10px; margin-bottom:26px; }
+  .auth-logo .brand-name{ font-size:23px; }
+  .field-icon{ position:relative; }
+  .field-icon .fi-glyph{ position:absolute; left:13px; top:38px; font-size:14px; opacity:.5; pointer-events:none; }
+  .field-icon input{ padding-left:38px; }
+  .field-icon .fi-eye{ position:absolute; right:10px; top:31px; background:none; border:none; cursor:pointer; font-size:15px; opacity:.55; padding:6px; }
+  .email-suggest-wrap{ position:relative; }
+  .email-suggest-item{ position:absolute; left:0; right:0; top:calc(100% + 4px); background:#fff; border:1px solid var(--line);
+    border-radius:9px; padding:9px 12px; font-size:13.5px; color:var(--ink-soft); cursor:pointer; box-shadow:0 8px 20px rgba(31,42,68,.10); z-index:5; }
+  .email-suggest-item:hover{ border-color:var(--accent); }
+  .email-suggest-item b{ color:var(--accent); font-weight:700; }
+  .auth-forgot{ text-align:right; margin-top:8px; }
+  .auth-link{ background:none; border:none; color:var(--accent); font-weight:700; font-size:13px; cursor:pointer; padding:0; }
+  .auth-divider{ display:flex; align-items:center; gap:10px; color:var(--ink-soft); font-size:12px; margin:20px 0 4px; }
+  .auth-divider::before, .auth-divider::after{ content:''; flex:1; height:1px; background:var(--line); }
+  .auth-bottom{ text-align:center; margin-top:16px; font-size:13.5px; color:var(--ink-soft); }
+  .auth-error{ font-size:12.5px; color:#C23B3B; margin-top:10px; min-height:14px; }
+  .auth-back{ margin-bottom:14px; }
+
+  .tiny-footer{ text-align:center; margin-top:18px; }
+  .tiny-link{ background:none; border:none; color:#9AA0BE; font-size:11.5px; cursor:pointer; text-decoration:underline; text-underline-offset:2px; }
+  .demo-box{ max-width:420px; margin:10px auto 0; background:#fff; border:1px dashed var(--line); border-radius:10px; padding:10px 14px; font-size:11.5px; color:var(--ink-soft); text-align:left; }
+  .demo-box code{ background:#F5F4FC; padding:1px 5px; border-radius:5px; }
+
+  .mini-topbar{ display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+
+  /* ---- STUDENT PORTAL (Classroom-inspired) ---- */
+  .student-shell{ max-width:640px; margin:0 auto; }
+  .classroom-banner{
+    border-radius:16px; padding:30px 26px; margin-bottom:18px; position:relative; overflow:hidden; color:#fff;
+  }
+  .classroom-banner::after{
+    content:''; position:absolute; right:-30px; bottom:-40px; width:160px; height:160px; border-radius:50%;
+    background:rgba(255,255,255,0.12);
+  }
+  .classroom-banner::before{
+    content:''; position:absolute; right:40px; top:-30px; width:80px; height:80px; border-radius:50%;
+    background:rgba(255,255,255,0.10);
+  }
+  .classroom-banner .bmeta{ font-size:12.5px; opacity:.85; text-transform:uppercase; letter-spacing:.06em; font-weight:700; }
+  .classroom-banner h2{ color:#fff; font-size:25px; margin-top:6px; }
+  .classroom-banner .bsub{ opacity:.9; font-size:13.5px; margin-top:4px; position:relative; z-index:1;}
+  .classroom-banner .repeat-flag{ opacity:.9; font-size:12px; margin-top:6px; position:relative; z-index:1; background:rgba(255,255,255,.18); display:inline-block; padding:3px 10px; border-radius:999px;}
+  .classroom-banner .logout{
+    position:absolute; top:20px; right:20px; background:rgba(255,255,255,0.18); border:none; color:#fff;
+    padding:6px 12px; border-radius:8px; font-size:12px; font-weight:700; cursor:pointer;
+  }
+
+  .next-card{ background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:12px; padding:16px 18px; margin-bottom:16px;}
+  .next-card .eyebrow{ color:#1E7A57; }
+  .next-row{ display:flex; gap:18px; margin-top:8px; flex-wrap:wrap; }
+  .next-item{ font-size:13.5px; }
+  .next-item b{ display:block; font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft); font-weight:700; margin-bottom:2px; }
+
+  .s-tabs{ display:flex; gap:4px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:4px; margin-bottom:16px;}
+  .s-tabs button{ flex:1; border:none; background:transparent; padding:10px; border-radius:9px; font-weight:700; font-size:13.5px; color:var(--ink-soft); cursor:pointer; font-family:'Inter',sans-serif;}
+  .s-tabs button.active{ background:var(--accent); color:#fff; }
+
+  .pin-card{ background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:16px 18px; margin-bottom:16px;}
+  .pin-card .eyebrow{ color:var(--accent); }
+  .s-progress-bar{ background:#EEF0F6; border-radius:999px; height:8px; margin-top:10px; overflow:hidden; }
+  .s-progress-fill{ background:var(--accent); height:100%; border-radius:999px; }
+
+  .stream-card{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  .stream-head{ display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+  .stream-icon{ width:34px; height:34px; border-radius:9px; display:flex; align-items:center; justify-content:center; font-size:16px; flex-shrink:0; }
+  .stream-icon svg{ width:16px; height:16px; }
+  .stream-icon.session{ background:var(--accent-soft); color:var(--accent); }
+  .stream-icon.material{ background:var(--amber-soft); color:var(--amber-ink); }
+  .stream-title{ font-weight:700; font-size:14px; }
+  .stream-date{ font-size:11.5px; color:var(--ink-soft); }
+
+  /* ---- MATERIAS / RDA ---- */
+  .subject-card h3{ font-size:16px; }
+  .rda-tabs{ display:flex; gap:6px; margin:12px 0; flex-wrap:wrap; }
+  .rda-tabs button{ border:1px solid var(--line); background:#fff; padding:6px 14px; border-radius:999px; font-size:12.5px; font-weight:700; color:var(--ink-soft); cursor:pointer; font-family:'Inter',sans-serif; }
+  .rda-tabs button.active{ background:var(--accent); border-color:var(--accent); color:#fff; }
+  .rda-upload{ background:#FAFAFD; border:1px solid var(--line); border-radius:10px; padding:14px; margin-top:4px; }
+</style>
+
+<script>
+/* EmailJS SDK v4.4.1 — incrustado directamente (no cargado desde CDN externo) para que funcione de forma confiable dentro del artefacto */
+var emailjs=function(e){"use strict";class t{constructor(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:0,t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"Network Error";this.status=e,this.text=t}}const i={origin:"https://api.emailjs.com",blockHeadless:!1,storageProvider:(()=>{if("undefined"!=typeof localStorage)return{get:e=>Promise.resolve(localStorage.getItem(e)),set:(e,t)=>Promise.resolve(localStorage.setItem(e,t)),remove:e=>Promise.resolve(localStorage.removeItem(e))}})()},r=e=>e?"string"==typeof e?{publicKey:e}:"[object Object]"===e.toString()?e:{}:{},o=function(e){let t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"https://api.emailjs.com";if(!e)return;const o=r(e);i.publicKey=o.publicKey,i.blockHeadless=o.blockHeadless,i.storageProvider=o.storageProvider,i.blockList=o.blockList,i.limitRate=o.limitRate,i.origin=o.origin||t},a=async function(e,r){let o=arguments.length>2&&void 0!==arguments[2]?arguments[2]:{};const a=await fetch(i.origin+e,{method:"POST",headers:o,body:r}),s=await a.text(),n=new t(a.status,s);if(a.ok)return n;throw n},s=(e,t,i)=>{if(!e||"string"!=typeof e)throw"The public key is required. Visit https://dashboard.emailjs.com/admin/account";if(!t||"string"!=typeof t)throw"The service ID is required. Visit https://dashboard.emailjs.com/admin";if(!i||"string"!=typeof i)throw"The template ID is required. Visit https://dashboard.emailjs.com/admin/templates"},n=e=>e.webdriver||!e.languages||0===e.languages.length,l=()=>new t(451,"Unavailable For Headless Browser"),c=(e,t)=>{if((e=>!e.list?.length||!e.watchVariable)(e))return!1;((e,t)=>{if(!Array.isArray(e))throw"The BlockList list has to be an array";if("string"!=typeof t)throw"The BlockList watchVariable has to be a string"})(e.list,e.watchVariable);const i=(r=t,o=e.watchVariable,r instanceof FormData?r.get(o):r[o]);var r,o;return"string"==typeof i&&e.list.includes(i)},d=()=>new t(403,"Forbidden"),m=async(e,t,i)=>{if(!t.throttle||!i)return!1;((e,t)=>{if("number"!=typeof e||e<0)throw"The LimitRate throttle has to be a positive number";if(t&&"string"!=typeof t)throw"The LimitRate ID has to be a non-empty string"})(t.throttle,t.id);const r=t.id||e,o=await(async(e,t,i)=>{const r=Number(await i.get(e)||0);return t-Date.now()+r})(r,t.throttle,i);return o>0||(await i.set(r,Date.now().toString()),!1)},h=()=>new t(429,"Too Many Requests"),p=async(e,t,o,p)=>{const u=r(p),b=u.publicKey||i.publicKey,g=u.blockHeadless||i.blockHeadless,f=u.storageProvider||i.storageProvider,w={...i.blockList,...u.blockList},y={...i.limitRate,...u.limitRate};if(g&&n(navigator))return Promise.reject(l());if(s(b,e,t),(e=>{if(e&&"[object Object]"!==e.toString())throw"The template params have to be the object. Visit https://www.emailjs.com/docs/sdk/send/"})(o),o&&c(w,o))return Promise.reject(d());if(await m(location.pathname,y,f))return Promise.reject(h());const v={lib_version:"4.4.1",user_id:b,service_id:e,template_id:t,template_params:o};return a("/api/v1.0/email/send",JSON.stringify(v),{"Content-type":"application/json"})},u=async(e,t,o,p)=>{const u=r(p),b=u.publicKey||i.publicKey,g=u.blockHeadless||i.blockHeadless,f=i.storageProvider||u.storageProvider,w={...i.blockList,...u.blockList},y={...i.limitRate,...u.limitRate};if(g&&n(navigator))return Promise.reject(l());const v=(e=>"string"==typeof e?document.querySelector(e):e)(o);s(b,e,t),(e=>{if(!e||"FORM"!==e.nodeName)throw"The 3rd parameter is expected to be the HTML form element or the style selector of the form"})(v);const j=new FormData(v);return c(w,j)?Promise.reject(d()):await m(location.pathname,y,f)?Promise.reject(h()):(j.append("lib_version","4.4.1"),j.append("service_id",e),j.append("template_id",t),j.append("user_id",b),a("/api/v1.0/email/send-form",j))};var b={init:o,send:p,sendForm:u,EmailJSResponseStatus:t};return e.EmailJSResponseStatus=t,e.default=b,e.init=o,e.send=p,e.sendForm=u,Object.defineProperty(e,"__esModule",{value:!0}),e}({});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+  if(window['pdfjsLib']) window['pdfjsLib'].GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+</script>
+</head>
+<body>
+<div class="app" id="app">Cargando…</div>
+
+<script>
+const SUPABASE_URL = 'https://mkpyfrsauqfuzwrgipbz.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1rcHlmcnNhdXFmdXp3cmdpcGJ6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY3ODIyODksImV4cCI6MjEwMjM1ODI4OX0.25SP7lgfDxCCSB644JwAV76inWyN_fupvPJQlkpIYpU';
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+sb.auth.onAuthStateChange((event)=>{
+  if(event === 'PASSWORD_RECOVERY'){
+    state.loggedIn = false; state.role = null; state.studentLoggedInId = null;
+    state.authScreen = 'reset-newpass';
+    render();
+  }
+});
+
+/* ---------- SUPABASE: perfiles y estudiantes reales ---------- */
+async function sbFetchProfile(userId){
+  const { data, error } = await sb.from('profiles').select('*').eq('id', userId).maybeSingle();
+  if(error){ console.error('sbFetchProfile', error); return null; }
+  return data;
+}
+async function sbGetTutorEmail(){
+  const { data, error } = await sb.from('profiles').select('email').eq('role','tutor').limit(1).maybeSingle();
+  if(error || !data) { console.error('sbGetTutorEmail', error); return null; }
+  return data.email;
+}
+function mapDbStudent(profile, studentRow){
+  const s = studentRow || {};
+  return {
+    id: profile.id, name: profile.name, email: profile.email,
+    career: s.career||'', semester: s.semester||'', subjects: s.subjects_note||'', period: s.period||'',
+    modality: s.modality||'Virtual', frequency: s.frequency||'',
+    color: s.color||BANNER_COLORS[0], repeats: s.repeats||'No', repeatsWhich: s.repeats_which||''
+  };
+}
+async function sbFetchStudentById(userId){
+  const [{data:profile, error:e1}, {data:studentRow, error:e2}] = await Promise.all([
+    sb.from('profiles').select('*').eq('id', userId).maybeSingle(),
+    sb.from('students').select('*').eq('id', userId).maybeSingle()
+  ]);
+  if(e1 || !profile){ console.error('sbFetchStudentById', e1); return null; }
+  if(e2) console.error('sbFetchStudentById (students)', e2);
+  return mapDbStudent(profile, studentRow);
+}
+async function sbFetchAllStudents(){
+  const [{data:profiles, error:e1}, {data:studentRows, error:e2}] = await Promise.all([
+    sb.from('profiles').select('*').eq('role','student').order('created_at', {ascending:true}),
+    sb.from('students').select('*')
+  ]);
+  if(e1){ console.error('sbFetchAllStudents (profiles)', e1); return []; }
+  if(e2) console.error('sbFetchAllStudents (students)', e2);
+  const byId = {}; (studentRows||[]).forEach(s=>byId[s.id]=s);
+  return (profiles||[]).map(p=>mapDbStudent(p, byId[p.id]));
+}
+
+/* ---------- SUPABASE: materias y archivos (Paso 5) ---------- */
+async function sbFetchSubjectsAndFiles(studentId){
+  const { data: subjectRows, error: e1 } = await sb.from('subjects').select('*').eq('student_id', studentId).order('created_at', {ascending:true});
+  if(e1){ console.error('sbFetchSubjectsAndFiles (subjects)', e1); return; }
+  const subjects = (subjectRows||[]).map(r=>({ id:r.id, name:r.name, modality:r.modality||'Virtual' }));
+  state.data.subjects[studentId] = subjects;
+
+  const bucket = {};
+  subjects.forEach(s=>{ bucket[s.id] = { rda1:[], rda2:[], rda3:[] }; });
+
+  const subjectIds = subjects.map(s=>s.id);
+  if(!subjectIds.length){ state.data.subjectFiles[studentId] = bucket; return; }
+
+  const { data: fileRows, error: e2 } = await sb.from('subject_files').select('*').in('subject_id', subjectIds).order('created_at', {ascending:true});
+  if(e2){ console.error('sbFetchSubjectsAndFiles (files)', e2); state.data.subjectFiles[studentId] = bucket; return; }
+
+  const uploaderIds = [...new Set((fileRows||[]).map(f=>f.uploaded_by).filter(Boolean))];
+  let uploaderNames = {};
+  if(uploaderIds.length){
+    const { data: profs } = await sb.from('profiles').select('id,name').in('id', uploaderIds);
+    (profs||[]).forEach(p=>uploaderNames[p.id]=p.name);
+  }
+
+  const fileIds = (fileRows||[]).map(f=>f.id);
+  let commentsByFile = {};
+  if(fileIds.length){
+    const { data: commentRows, error: e4 } = await sb.from('file_comments').select('*').in('file_id', fileIds).order('created_at', {ascending:true});
+    if(e4) console.error('sbFetchSubjectsAndFiles (file_comments)', e4);
+    (commentRows||[]).forEach(c=>{
+      (commentsByFile[c.file_id] = commentsByFile[c.file_id] || []).push({ id:c.id, authorId:c.author_id, author:c.author_name||'PeerUp', text:c.text, date:c.created_at });
+    });
+  }
+
+  for(const f of (fileRows||[])){
+    let fileUrl = null;
+    if(f.file_url){
+      const { data: signed, error: e3 } = await sb.storage.from('peerup-files').createSignedUrl(f.file_url, 3600);
+      if(!e3 && signed) fileUrl = signed.signedUrl;
+    }
+    const key = 'rda'+f.rda;
+    if(!bucket[f.subject_id]) bucket[f.subject_id] = { rda1:[], rda2:[], rda3:[] };
+    bucket[f.subject_id][key].push({
+      id:f.id, title:f.title, note:f.note||'', date:(f.created_at||'').slice(0,10),
+      fileName:f.file_name, fileData:fileUrl, storagePath:f.file_url, by: uploaderNames[f.uploaded_by] || 'PeerUp', byId: f.uploaded_by,
+      comments: commentsByFile[f.id] || []
+    });
+  }
+  state.data.subjectFiles[studentId] = bucket;
+}
+
+async function sbFetchSessions(studentId){
+  const { data: rows, error } = await sb.from('sessions').select('*').eq('student_id', studentId).order('date', {ascending:true});
+  if(error){ console.error('sbFetchSessions', error); return; }
+  const list = [];
+  for(const r of (rows||[])){
+    let photoData = null;
+    if(r.photo_url){
+      const { data: signed, error: e3 } = await sb.storage.from('peerup-files').createSignedUrl(r.photo_url, 3600);
+      if(!e3 && signed) photoData = signed.signedUrl;
+    }
+    list.push({ id:r.id, date:r.date, topic:r.topic, before:r.before_text||'', during:r.during_text||'', agreement:r.agreement||'', photoName:r.photo_name||null, photoData });
+  }
+  state.data.sessions[studentId] = list;
+}
+async function sbFetchStudentExtras(studentId){
+  const { data: row, error } = await sb.from('students').select('semaphore, plan, current_week, next_session_date, next_session_time, next_session_modality, next_session_note').eq('id', studentId).maybeSingle();
+  if(error){ console.error('sbFetchStudentExtras', error); }
+  if(row){
+    state.data.semaphore[studentId] = row.semaphore || {};
+    state.data.plan[studentId] = row.plan || [];
+    state.data.currentWeek[studentId] = row.current_week || 1;
+    state.data.nextSession[studentId] = {
+      date: row.next_session_date || '', time: row.next_session_time || '',
+      modality: row.next_session_modality || '', note: row.next_session_note || ''
+    };
+  }
+  const { data: noteRows, error: e2 } = await sb.from('tutor_notes').select('*').eq('student_id', studentId).order('created_at', {ascending:true});
+  if(!e2) state.data.notes[studentId] = (noteRows||[]).map(n=>n.text);
+}
+async function sbFetchPosts(studentId){
+  const { data: postRows, error: e1 } = await sb.from('posts').select('*').eq('student_id', studentId).order('created_at', {ascending:true});
+  if(e1){ console.error('sbFetchPosts (posts)', e1); return; }
+  const postIds = (postRows||[]).map(p=>p.id);
+  let commentRows = [];
+  if(postIds.length){
+    const { data, error: e2 } = await sb.from('post_comments').select('*').in('post_id', postIds).order('created_at', {ascending:true});
+    if(e2) console.error('sbFetchPosts (comments)', e2);
+    commentRows = data || [];
+  }
+  const byPost = {};
+  commentRows.forEach(c=>{
+    (byPost[c.post_id] = byPost[c.post_id] || []).push({ id:c.id, authorId:c.author_id, author:c.author_name||'PeerUp', text:c.text, date:c.created_at });
+  });
+  state.data.posts[studentId] = (postRows||[]).map(p=>({
+    id:p.id, authorId:p.author_id, author:p.author_name||'PeerUp', text:p.text, date:p.created_at, comments: byPost[p.id]||[]
+  }));
+}
+async function loadStudentWorkspace(studentId){
+  await Promise.all([ sbFetchSubjectsAndFiles(studentId), sbFetchSessions(studentId), sbFetchStudentExtras(studentId), sbFetchPosts(studentId) ]);
+}
+
+async function sbFetchAppSettings(){
+  const { data, error } = await sb.from('app_settings').select('*').eq('id','default').maybeSingle();
+  if(error){ console.error('sbFetchAppSettings', error); return; }
+  if(data){
+    state.data.emailjsConfig = {
+      publicKey: data.emailjs_public_key || '', serviceId: data.emailjs_service_id || '', templateId: data.emailjs_template_id || ''
+    };
+  }
+}
+async function sbSaveAppSettings(cfg){
+  const { error } = await sb.from('app_settings').update({
+    emailjs_public_key: cfg.publicKey, emailjs_service_id: cfg.serviceId, emailjs_template_id: cfg.templateId
+  }).eq('id','default');
+  return error;
+}
+
+const STORE = { students:'students', objectives:'objectives', sessions:'sessions', subjects:'subjects',
+  subjectFiles:'subjectFiles', semaphore:'semaphore', notes:'tutor_notes', plan:'plan', nextSession:'nextSession', accounts:'accounts',
+  currentWeek:'currentWeek', posts:'posts', emailLog:'emailLog', emailjsConfig:'emailjsConfig' };
+const BANNER_COLORS = ['#6A4CFF','#4CC9A0','#FF6B6B','#FFB84D','#3E8FD9','#8E4585'];
+const RDA_KEYS = ['rda1','rda2','rda3'];
+const ICON_CHAT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>';
+const ICON_CLIP = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>';
+const ICON_PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg>';
+const rdaLabel = k => k.replace('rda','RDA ');
+const DEFAULT_TUTOR_NAME = 'Francesca Cabezas Pereira';
+function tutorFullName(){ return (state.data && state.data.accounts && state.data.accounts.tutor.name) || DEFAULT_TUTOR_NAME; }
+function tutorFirstName(){ return tutorFullName().split(' ')[0]; }
+
+/* ---------- EMAIL: composing + local outbox (see nota de envío in "Correo") ---------- */
+function welcomeEmailBody(student){
+  const firstName = student.name.split(' ')[0];
+  return `Hola ${firstName},
+
+Soy ${tutorFirstName()}, tu tutora par, y quiero que este espacio te sirva de verdad durante el semestre :)
+
+Antes que nada, quiero contarte brevemente de qué se trata esto. La tutoría par es un acompañamiento entre estudiantes: yo ya pasé por las materias que estás estudiando, así que puedo ayudarte con técnicas de estudio, dudas puntuales de contenido, tutorías de temas específicos, etc.
+
+Esta es una relación horizontal (compañero a compañero)
+
+Así que en la plataforma PeerUp vas a poder:
+
+· Ver la fecha, hora y modalidad de nuestra próxima sesión.
+· Revisar el resumen de lo que trabajamos en cada encuentro y los acuerdos que quedamos.
+· Encontrar el material que suba por materia y por RDA (guías, ejercicios, apuntes).
+· Subir tú también tus propios archivos o dudas cuando quieras.
+
+Para motivos de registro de nuestras actividades y contenido compartido, el principal medio de comunicación será siempre la plataforma PeerUp. Por ahí enviaré documentos y demás información. Sin embargo, siempre estaré pendiente a WhatsApp (mi número: 0999958634). Cuando quieras entrar, usa tu correo institucional y crea una contraseña.
+
+Nos vemos pronto <3
+
+Con cariño,
+${tutorFullName()}
+Tutora par · PeerUp`;
+}
+
+function materialUploadEmailBody(opts){
+  return `Hola ${tutorFirstName()},
+
+${opts.studentName} subió un archivo en PeerUp:
+
+· Materia: ${opts.subjectName} · RDA${opts.rda}
+· Título: ${opts.title}${opts.note ? `\n· Nota: ${opts.note}` : ''}
+
+Puedes revisarlo entrando a PeerUp.
+
+—
+Este correo fue generado automáticamente por PeerUp.`;
+}
+
+function tablonPostEmailBody(opts){
+  return `Hola ${tutorFirstName()},
+
+${opts.studentName} publicó algo nuevo en su tablón:
+
+"${opts.text}"
+
+Puedes responder entrando a PeerUp.
+
+—
+Este correo fue generado automáticamente por PeerUp.`;
+}
+
+function tutorPostToStudentEmailBody(opts){
+  return `Hola ${opts.studentFirstName},
+
+${tutorFirstName()} publicó algo nuevo en tu tablón de PeerUp:
+
+"${opts.text}"
+
+Puedes verlo y responder entrando a PeerUp.
+
+—
+Este correo fue generado automáticamente por PeerUp.`;
+}
+
+function tutorMaterialEmailBody(opts){
+  return `Hola ${opts.studentFirstName},
+
+${tutorFirstName()} subió un material nuevo en PeerUp:
+
+· Materia: ${opts.subjectName} · RDA${opts.rda}
+· Título: ${opts.title}${opts.note ? `\n· Nota: ${opts.note}` : ''}
+
+Puedes revisarlo entrando a PeerUp.
+
+—
+Este correo fue generado automáticamente por PeerUp.`;
+}
+
+function mailtoHref(to, subject, body){
+  return `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+/* ---------- EmailJS: real sending, configured from the "Correo" tab ---------- */
+let emailjsReady = false;
+function emailjsConfigured(){
+  const c = state.data.emailjsConfig || {};
+  return !!(c.publicKey && c.serviceId && c.templateId);
+}
+function ensureEmailjsInit(){
+  if(emailjsReady) return;
+  const c = state.data.emailjsConfig || {};
+  if(!c.publicKey || typeof emailjs==='undefined') return;
+  try{ emailjs.init({ publicKey: c.publicKey }); emailjsReady = true; }catch(e){ console.error(e); }
+}
+async function sendViaEmailjs(to, subject, body){
+  if(!emailjsConfigured() || typeof emailjs==='undefined') return { ok:false, reason:'no-config' };
+  ensureEmailjsInit();
+  const c = state.data.emailjsConfig;
+  try{
+    await emailjs.send(c.serviceId, c.templateId, { to_email: to, subject: subject, message: body, from_name: tutorFullName() });
+    return { ok:true };
+  }catch(e){
+    console.error('EmailJS error', e);
+    return { ok:false, reason:'send-failed' };
+  }
+}
+
+async function logEmail(to, subject, body){
+  state.data.emailLog = state.data.emailLog || [];
+  const entry = { id:Date.now()+Math.random().toString(36).slice(2,6), to, subject, body, date:new Date().toISOString(), status:'pendiente' };
+  state.data.emailLog.unshift(entry);
+  await sset(STORE.emailLog, state.data.emailLog, true);
+  if(emailjsConfigured()){
+    const result = await sendViaEmailjs(to, subject, body);
+    entry.status = result.ok ? 'enviado' : 'falló';
+    await sset(STORE.emailLog, state.data.emailLog, true);
+  } else {
+    entry.status = 'sin-configurar';
+    await sset(STORE.emailLog, state.data.emailLog, true);
+  }
+  return entry;
+}
+
+const LOGO_SVG = `<svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 8C6 5.79 7.79 4 10 4H30C32.21 4 34 5.79 34 8V22C34 24.21 32.21 26 30 26H16L9 32V26H10C7.79 26 6 24.21 6 22V8Z" fill="#EFEBFF" stroke="#6A4CFF" stroke-width="2"/>
+<circle cx="16" cy="14" r="3.4" fill="#6A4CFF"/>
+<path d="M11 20.2c0-2.76 2.24-4.6 5-4.6s5 1.84 5 4.6" fill="#6A4CFF"/>
+<circle cx="24.6" cy="12.6" r="2.8" fill="#4CC9A0"/>
+<path d="M20.4 18.2c0-2.3 1.9-3.8 4.2-3.8s4.2 1.5 4.2 3.8" fill="#4CC9A0"/>
+</svg>`;
+
+function brandName(){ return `<span class="brand-name">Peer<b>Up</b></span>`; }
+
+function authIllustration(){
+  return `
+  <div class="auth-photo-wrap"><img class="auth-photo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAKAAoADASIAAhEBAxEB/8QAHQABAAEFAQEBAAAAAAAAAAAAAAECAwQFBgcICf/EAFUQAAEDAwIDBQQGBgYJAwEFCQEAAgMEBREGIRIxQQcTUWFxIoGRoQgUMkKxwRUjUmJy0TNDgpKi4RYkNFOys8LS8ERjgyUXJlRz8TU3VWV1hKPD0//EABwBAQACAwEBAQAAAAAAAAAAAAABAgMEBQYHCP/EADkRAAICAgAEAwUHAgUFAQAAAAABAgMEEQUSITETQVEGIjJhcRSBkaGxwdEj8BUzQlLhFjVDcvE0/9oADAMBAAIRAxEAPwD6M0jYKa20EU8sTJKyRoc57hngzyA8F0SpwqgFupJLSLgKVCKWRolD6InTCgEDwUoEQaCKEQBERAFKhBsgCZRT0QEIiINEqFIUZyUGiVG/JSUxt1Qkj1U8wiIQFClQg0EymUQaCIEQAKVCBASihEA9VKJugBUKT6qEAUqFPRBoIoT0QaCFEQaCImFI0EG6FFBI6p70T3oRockTyRBoKdkUINE9EUIg0FKYRCSFPmiIRohFPRQg0ApxsoUoNEIpQc0BCKSoQBFOU6oCEUqM9UA3REU7JCe5EwmwOShSiAgrndW6cprpRSTQwtZWsaXMe0YL8fdPjldGg5qGtrTBHNSozuikE9UREAyhRFA2CnmiICQigDzT3oAiIhCA54REQklRlSo6oCVGEUoCCilR8UA2REQBCiIQEREJAREHmmiAiIgBKdE6IhI6oidEIH4KeihSeSEkJ0Top9yEdiECKUJIREQDKFMYUFAFKgKeinQClQigEndQOaFCgCIhQBFClAFOygogClQpQBQgRAN0REATKdECAInVEAQJuiAJ1REAKdeQQ7p5ICVCBN0IGEKIhIREQBFKBCGUoPJEUkkoiIAnVEUDYTqgRAEToiAJlEOyAbYREQBSo8+iICVHREQgIURCQEPgpUIBhSoRAE9ERNAIhRToBERACiIoAREQBCiIAnVEygHoibJt70AQckKIAoUopAREUAIgRAERCpA5KCVPNQoBAVQUIpBJRAiMBETxUAnCjqiIAiZRAOiJ1wiAdURE0AiKUAUc0TogCIiABERAFKhAgCBEQElEUICFKjClSAgRM7IAEwiKCNhERCQERFICIiAdERFCA3REUgIiKAMlOaeaICVGfFCiAIURSB0RNlAQEhOae9QgJREUAIiIAnREQAeCIEQDqiIgCIgUgKFPJCoGwiIp2AnREyoARFCkEqPNECaAHJSoUqAQUKkqFIClEQBEKIAiKFAJTdEQBETogCJ8kQBERAEREAREQAoifFAMYROaIAiIgAUqFKApUlQFKkBAiKNEaHVERBoISnVEJCx3VlMKwUhmHfEfZx8lfJABccADcriZqkm4Oqwd+84x8dls49Hi7+RKWzt0VMbxJG2Ru7XAOClaxBPRERSAiImgE8UQKCAibohIREQAonJFOwQpRE2AgRCgCIiABERGAh5ImFACIiAFM7IUUoBFCn3IAOSIiMD1REUEaCIinRIKBQiAFCgRAEUlDyUAhERSCUCgKUAUdVKhGCVCdFKgBEJUdU0CVClEARNkQgIg5IhIROqdEAREQBE6p1QAoiIAiYQoAiDKdUBCnZEUgIU2QqAEREQCpmL2wvdE0OeGnhB6noqvFFIOJr62vkcWVcko3+wRwj4LEx1XezxRzsLJWNc0jG4yuIfA9tYaXHtB/B784XYxb4zTSWtF4svUNTXRENpJJf4W7j4LsaUyupo3TNDZS0cY8ClNDHTxNjja1oAxsMZVzK599ytfRaKthETrha+yAiIgCJ0TooA5oURAEREA9URPVAEREAUZTKIBlSFCBASiIpYCIigBERCAhREJRCnoiIAiJhAETnyT1CAInVFOwQpRAmwQpRAmwOijKlCjA5JzRQoBPqoQpyQBETqgClMogHVERSAidUUEBOie9EAROqlCSERDzQDqgREBKhFPqgIRSVCAJ1REAREQMIiBSAShRFGgEREAREKkA8lgvttKbiK0h3eZzjO2fFZqhTGUo9mCURFAGT4InRSoARECkBTnZR05IoAKIiAbJ1REARPcgUgKMqUKAgIiKAEUogIUhQp5KQERFACIikBAiBQQERShJCIeaBAERFICdURQB6JsECIAiIgCgqSoQBAmEQEqFIUFAFClBvzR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" alt="Dos estudiantes trabajando juntos en una laptop"></div>
+  `;
+}
+
+let state = {
+  loggedIn:false,
+  role:null,               // 'tutor' | 'student'
+  currentUserId:null,      // uuid of whoever is logged in right now, used to decide delete permissions
+  authScreen:'login',      // 'login' | 'register' | 'reset-request' | 'reset-newpass'
+  tab:'inicio',
+  tutorStudentId:null,
+  tutorReadOnlyMode:false, // toggled by the tutor herself, e.g. to show her mentor without risk of editing
+  studentLoggedInId:null,
+  studentTab:'stream',
+  showAddStudent:false,
+  planEditing:false,
+  editingStudentInfo:false,
+  editingPostId:null,
+  editingCommentId:null,
+  editingFileCommentId:null,
+  activeSubjectRda:{},
+  previewAsStudent:false,   // tutor viewing the portal as the student sees it
+  resetEmail:null, resetCode:null,
+  streamFilter:'todo'       // 'todo' | 'sesiones' | 'materiales' filter for student "Novedades"
+};
+
+function hasClaudeStorage(){ return !!(window.storage && typeof window.storage.get==='function' && typeof window.storage.set==='function'); }
+async function sget(key, shared){
+  try{
+    if(hasClaudeStorage()){
+      const r = await window.storage.get(key, shared);
+      return r ? JSON.parse(r.value) : null;
+    }
+    const raw = localStorage.getItem('peerup_'+key);
+    return raw ? JSON.parse(raw) : null;
+  }catch(e){ return null; }
+}
+async function sset(key, value, shared){
+  try{
+    if(hasClaudeStorage()){ await window.storage.set(key, JSON.stringify(value), shared); return; }
+    localStorage.setItem('peerup_'+key, JSON.stringify(value));
+  }catch(e){ console.error(e); }
+}
+
+function defaultPlanBlocks(){
+  return [
+    { id:'b1', label:'Semana 1-2 · Diagnóstico', text:'Conocer materias, hábitos de estudio previos y dificultades del semestre pasado. Cerrar con una meta SMART inicial.' },
+    { id:'b2', label:'Semana 2-5 · Bloque RDA1 (≈3 sesiones)', text:'Refuerzo del contenido más urgente + una técnica de estudio para probar entre sesiones.' },
+    { id:'b3', label:'Semana 5-6 · Cierre RDA1', text:'Revisar qué funcionó, ajustar la meta si hace falta.' },
+    { id:'b4', label:'Semana 6-10 · Bloque RDA2 (≈3 sesiones)', text:'Igual estructura; buscar más autonomía.' },
+    { id:'b5', label:'Semana 11-15 · Bloque RDA3 (≈3-4 sesiones)', text:'Consolidar. Priorizar si hay riesgo de materia.' },
+    { id:'b6', label:'Semana 16 · Cierre', text:'Antes, ahora y después + técnica 3-2-1 + informe final.' }
+  ];
+}
+
+const seed = {
+  accounts:{
+    tutor:{ name:DEFAULT_TUTOR_NAME, email:'francesca@peerup.app', password:'francesca2026' }
+  },
+  students:[
+    { id:'s1', name:'Ana Belén Torres', email:'ana.torres@peerup.app', password:'ana2026', career:'Economía', semester:'2.° semestre',
+      subjects:'Cálculo I, Economía', modality:'Virtual', frequency:'Jueves 16:00', color:BANNER_COLORS[0], repeats:'Sí', repeatsWhich:'Estadística' },
+    { id:'s2', name:'Marco Vélez', email:'marco.velez@peerup.app', password:'marco2026', career:'Ingeniería Civil', semester:'1.° semestre',
+      subjects:'Física I', modality:'Presencial', frequency:'Martes 10:00', color:BANNER_COLORS[1], repeats:'No', repeatsWhich:'' }
+  ],
+  objectives:{
+    s1:[{ id:1, text:'Comprender la regla de la cadena en derivadas antes del RDA1.', progress:70, status:'green' }],
+    s2:[{ id:1, text:'Ubicar bienestar estudiantil y coordinación de carrera.', progress:100, status:'green' }]
+  },
+  sessions:{
+    s1:[
+      { id:1, date:'2026-08-06', topic:'Diagnóstico inicial', before:'Revisar materias y semestre pasado.',
+        during:'Conversamos sobre su rutina de estudio y las materias que más le cuestan (Cálculo I).',
+        agreement:'Ana revisará sus apuntes de derivadas antes de la próxima sesión.', photoName:null, photoData:null },
+      { id:2, date:'2026-08-13', topic:'Reglas de derivación', before:'Revisamos el acuerdo anterior.',
+        during:'Practicamos 5 ejercicios de regla de la cadena juntas.',
+        agreement:'Ana resolverá los ejercicios 1-5 de la guía antes del jueves.', photoName:null, photoData:null }
+    ],
+    s2:[
+      { id:1, date:'2026-08-11', topic:'Recorrido por la universidad', before:'Preparar mapa de la facultad.',
+        during:'Le mostré biblioteca, bienestar estudiantil y coordinación de carrera.',
+        agreement:'Marco visitará bienestar estudiantil esta semana para conocer los servicios.', photoName:null, photoData:null }
+    ]
+  },
+  subjects:{
+    s1:[ { id:'sub1', name:'Cálculo I', modality:'Virtual' } ],
+    s2:[ { id:'sub2', name:'Física I', modality:'Presencial' } ]
+  },
+  subjectFiles:{
+    s1:{ sub1:{ rda1:[ { id:1, title:'Guía de ejercicios: Regla de la cadena', note:'Ejercicios 1 al 10, con soluciones al final.', date:'2026-08-13', fileName:null, fileData:null, by:DEFAULT_TUTOR_NAME.split(' ')[0] } ], rda2:[], rda3:[] } },
+    s2:{ sub2:{ rda1:[], rda2:[], rda3:[] } }
+  },
+  semaphore:{ s1:{ 'Cálculo I':'amber', 'Organización del tiempo':'amber' }, s2:{ 'Adaptación':'green' } },
+  notes:{ s1:['Le cuesta empezar cuando tiene muchas tareas acumuladas.'], s2:[] },
+  plan:{ s1:defaultPlanBlocks(), s2:defaultPlanBlocks() },
+  nextSession:{
+    s1:{ date:'2026-08-20', time:'16:00', modality:'Virtual', note:'Seguimos con regla de la cadena.' },
+    s2:{ date:'2026-08-19', time:'10:00', modality:'Presencial', note:'Cómo le fue en bienestar estudiantil.' }
+  },
+  currentWeek:{ s1:2, s2:2 },
+  posts:{ s1:[], s2:[] },
+  emailLog:[],
+  emailjsConfig:{ publicKey:'', serviceId:'', templateId:'' }
+};
+
+async function loadAll(){
+  const [students, objectives, sessions, subjects, subjectFiles, semaphore, notes, plan, nextSession, accounts, currentWeek, posts, emailLog, emailjsConfig] = await Promise.all([
+    sget(STORE.students,true), sget(STORE.objectives,true), sget(STORE.sessions,true),
+    sget(STORE.subjects,true), sget(STORE.subjectFiles,true), sget(STORE.semaphore,true), sget(STORE.notes,false),
+    sget(STORE.plan,true), sget(STORE.nextSession,true), sget(STORE.accounts,true),
+    sget(STORE.currentWeek,true), sget(STORE.posts,true), sget(STORE.emailLog,true), sget(STORE.emailjsConfig,true)
+  ]);
+  state.data = {
+    students: students || seed.students,
+    objectives: objectives || seed.objectives,
+    sessions: sessions || seed.sessions,
+    subjects: subjects || seed.subjects,
+    subjectFiles: subjectFiles || seed.subjectFiles,
+    semaphore: semaphore || seed.semaphore,
+    notes: notes || seed.notes,
+    plan: plan || seed.plan,
+    nextSession: nextSession || seed.nextSession,
+    accounts: accounts || seed.accounts,
+    currentWeek: currentWeek || seed.currentWeek,
+    posts: posts || seed.posts,
+    emailLog: emailLog || seed.emailLog,
+    emailjsConfig: emailjsConfig || seed.emailjsConfig
+  };
+  if(!students) await sset(STORE.students, state.data.students, true);
+  if(!objectives) await sset(STORE.objectives, state.data.objectives, true);
+  if(!sessions) await sset(STORE.sessions, state.data.sessions, true);
+  if(!subjects) await sset(STORE.subjects, state.data.subjects, true);
+  if(!subjectFiles) await sset(STORE.subjectFiles, state.data.subjectFiles, true);
+  if(!semaphore) await sset(STORE.semaphore, state.data.semaphore, true);
+  if(!notes) await sset(STORE.notes, state.data.notes, false);
+  if(!plan) await sset(STORE.plan, state.data.plan, true);
+  if(!nextSession) await sset(STORE.nextSession, state.data.nextSession, true);
+  if(!accounts) await sset(STORE.accounts, state.data.accounts, true);
+  if(!currentWeek) await sset(STORE.currentWeek, state.data.currentWeek, true);
+  if(!posts) await sset(STORE.posts, state.data.posts, true);
+  if(!emailLog) await sset(STORE.emailLog, state.data.emailLog, true);
+  if(!emailjsConfig) await sset(STORE.emailjsConfig, state.data.emailjsConfig, true);
+  ensureEmailjsInit();
+  if(!state.tutorStudentId && state.data.students.length) state.tutorStudentId = state.data.students[0].id;
+}
+
+function ensureStudentBuckets(id){
+  if(!id) return;
+  const d = state.data;
+  if(!d.objectives[id]) d.objectives[id] = [];
+  if(!d.sessions[id]) d.sessions[id] = [];
+  if(!d.subjects[id]) d.subjects[id] = [];
+  if(!d.subjectFiles[id]) d.subjectFiles[id] = {};
+  if(!d.semaphore[id]) d.semaphore[id] = {};
+  if(!d.notes[id]) d.notes[id] = [];
+  if(!d.plan[id]) d.plan[id] = defaultPlanBlocks();
+  if(!d.nextSession[id]) d.nextSession[id] = { date:'', time:'', modality:'Virtual', note:'' };
+  if(!d.currentWeek[id]) d.currentWeek[id] = 1;
+  if(!d.posts[id]) d.posts[id] = [];
+}
+function ensureSubjectBucket(studentId, subjectId){
+  if(!state.data.subjectFiles[studentId]) state.data.subjectFiles[studentId] = {};
+  if(!state.data.subjectFiles[studentId][subjectId]) state.data.subjectFiles[studentId][subjectId] = { rda1:[], rda2:[], rda3:[] };
+}
+function seedSubjectsFromText(studentId, text){
+  if(!text) return;
+  text.split(',').map(t=>t.trim()).filter(Boolean).forEach(name=>{
+    const subjId = 'sub'+Date.now()+Math.random().toString(36).slice(2,7);
+    state.data.subjects[studentId].push({ id:subjId, name, modality:'Virtual' });
+    ensureSubjectBucket(studentId, subjId);
+  });
+}
+
+function pillFor(status){
+  const map = { green:['green','En progreso'], amber:['amber','Necesita atención'], red:['red','Requiere apoyo'] };
+  const [cls,label] = map[status] || map.green;
+  return `<span class="pill ${cls}"><span class="dot ${cls}" style="margin-right:5px;"></span>${label}</span>`;
+}
+function fmtDate(iso){
+  if(!iso) return '';
+  const d = new Date(iso+'T00:00:00');
+  return d.toLocaleDateString('es-EC', { day:'numeric', month:'short' });
+}
+function fmtDateLong(iso){
+  if(!iso) return '';
+  const d = new Date(iso+'T00:00:00');
+  return d.toLocaleDateString('es-EC', { weekday:'long', day:'numeric', month:'long' });
+}
+function initials(name){ return name.split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase(); }
+function suggestedPeriod(){
+  const d = new Date();
+  const half = (d.getMonth()+1) <= 6 ? '01' : '02';
+  return `${d.getFullYear()}-${half}`;
+}
+function escapeHtml(s){ return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function wireEmailSuggest(inputId){
+  const inp = document.getElementById(inputId);
+  const box = document.getElementById(inputId+'-suggest-box');
+  if(!inp || !box) return;
+  const update = ()=>{
+    const v = inp.value.trim();
+    if(v && !v.includes('@')){
+      box.style.display='block';
+      box.innerHTML = `${escapeHtml(v)}<b>@puce.edu.ec</b>`;
+    } else {
+      box.style.display='none';
+    }
+  };
+  inp.oninput = update;
+  inp.onfocus = update;
+  box.onmousedown = (e)=>{
+    e.preventDefault();
+    inp.value = inp.value.trim() + '@puce.edu.ec';
+    box.style.display='none';
+    inp.focus();
+  };
+  inp.onblur = ()=> setTimeout(()=>{ box.style.display='none'; }, 150);
+}
+function readFileAsDataURL(file){ return new Promise((res,rej)=>{ const r=new FileReader(); r.onload=()=>res(r.result); r.onerror=rej; r.readAsDataURL(file); }); }
+function currentStudentFor(id){ return state.data.students.find(s=>s.id===id); }
+function isPdf(name, data){ return (name && name.toLowerCase().endsWith('.pdf')) || (data && data.startsWith('data:application/pdf')); }
+function isImg(name, data){
+  const isImgExt = name && /\.(png|jpe?g|gif|webp|bmp|svg)$/i.test(name.toLowerCase());
+  return isImgExt || (data && data.startsWith('data:image/'));
+}
+
+function filePreviewHtml(fileName, fileData, fileId){
+  if(!fileData) return '';
+  if(isPdf(fileName, fileData)) return `
+    <div class="pdf-viewer" id="pdf-viewer-${fileId}" data-pdf-url="${fileData}">
+      <div class="pdf-viewer-loading">Cargando vista previa…</div>
+    </div>`;
+  if(isImg(fileName, fileData)) return `<img class="photo-thumb" src="${fileData}" alt="${fileName||'Adjunto'}">`;
+  return '';
+}
+
+async function renderPdfViewer(containerId, url){
+  const container = document.getElementById(containerId);
+  if(!container || container.dataset.rendered==='1') return;
+  container.dataset.rendered = '1';
+  try{
+    const pdf = await pdfjsLib.getDocument(url).promise;
+    container.innerHTML = '';
+    const pageCount = Math.min(pdf.numPages, 15);
+    for(let i=1;i<=pageCount;i++){
+      const page = await pdf.getPage(i);
+      const viewport = page.getViewport({ scale: 1.3 });
+      const canvas = document.createElement('canvas');
+      canvas.width = viewport.width; canvas.height = viewport.height;
+      canvas.style.width = '100%'; canvas.style.height = 'auto'; canvas.style.display = 'block'; canvas.style.marginBottom = '6px';
+      container.appendChild(canvas);
+      await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+    }
+    if(pdf.numPages > pageCount){
+      const note = document.createElement('div');
+      note.className = 'item-meta'; note.style.textAlign='center'; note.style.padding='6px';
+      note.textContent = `Mostrando las primeras ${pageCount} páginas de ${pdf.numPages}. Abre el archivo para verlo completo.`;
+      container.appendChild(note);
+    }
+  }catch(e){
+    console.error('renderPdfViewer', e);
+    container.innerHTML = '<div class="empty">No se pudo mostrar la vista previa. Puedes abrir o descargar el archivo abajo.</div>';
+  }
+}
+
+async function removeStorageFolder(prefix){
+  async function listAllFiles(path){
+    const { data, error } = await sb.storage.from('peerup-files').list(path, { limit: 200 });
+    if(error || !data) return [];
+    let files = [];
+    for(const item of data){
+      const itemPath = path ? `${path}/${item.name}` : item.name;
+      if(item.id === null){ files = files.concat(await listAllFiles(itemPath)); }
+      else{ files.push(itemPath); }
+    }
+    return files;
+  }
+  try{
+    const files = await listAllFiles(prefix);
+    if(files.length) await sb.storage.from('peerup-files').remove(files);
+  }catch(e){ console.error('removeStorageFolder', e); }
+}
+
+async function downloadFile(url, filename){
+  try{
+    const resp = await fetch(url);
+    const blob = await resp.blob();
+    const blobUrl = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = blobUrl; a.download = filename || 'archivo';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(blobUrl), 4000);
+  }catch(e){
+    window.open(url, '_blank');
+  }
+}
+
+function render(){
+  const app = document.getElementById('app');
+  let html;
+  if(!state.loggedIn){
+    html = authShell();
+  } else if(state.role==='student'){
+    html = miniTopbar() + studentPortal();
+  } else if(state.previewAsStudent){
+    html = previewBanner() + studentPortalForPreview();
+  } else {
+    html = topbar() + tutorLayout();
+  }
+  app.innerHTML = html;
+  attachHandlers();
+}
+
+function previewBanner(){
+  return `<div class="panel" style="background:var(--accent-soft); border-color:var(--accent); display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+    <span style="font-weight:700; color:var(--accent); font-size:13.5px;">Vista previa: así ve el estudiante la plataforma</span>
+    <button class="btn small" id="exit-preview">← Volver a la vista de tutor/a</button>
+  </div>`;
+}
+function studentPortalForPreview(){
+  const d = state.data;
+  let s = d.students.find(x=>x.id===state.tutorStudentId);
+  if(!s && d.students.length){ s = d.students[0]; state.tutorStudentId = s.id; }
+  if(!s) return `<div class="panel"><div class="empty">Añade un estudiante primero.</div></div>`;
+  ensureStudentBuckets(s.id);
+  return `
+  <div class="student-shell">
+    <div class="classroom-banner" style="background:${s.color};">
+      <div class="bmeta">${s.career}</div>
+      <h2>Hola, ${s.name.split(' ')[0]}</h2>
+      <div class="bsub">${s.semester} · ${s.modality}</div>
+      ${s.repeats==='Sí' ? `<div class="repeat-flag">Repite: ${s.repeatsWhich||'una materia'}</div>` : ''}
+    </div>
+    <div class="s-tabs">
+      <button data-stab="stream" class="${state.studentTab==='stream'?'active':''}">Novedades</button>
+      <button data-stab="materias" class="${state.studentTab==='materias'?'active':''}">Materias</button>
+    </div>
+    ${state.studentTab==='materias' ? subjectsBlock(s.id, { canManage:false, canUpload:false }) : studentStream(s)}
+  </div>`;
+}
+
+/* ---------- AUTH ---------- */
+function authShell(){
+  if(state.authScreen==='register') return registerScreen();
+  if(state.authScreen==='reset-request') return resetRequestScreen();
+  if(state.authScreen==='reset-newpass') return resetNewPassScreen();
+  return loginScreen();
+}
+
+function findAccountByEmail(email){
+  const e = (email||'').toLowerCase();
+  if(state.data.accounts.tutor.email.toLowerCase()===e) return { kind:'tutor', account:state.data.accounts.tutor };
+  const student = state.data.students.find(s=>s.email && s.email.toLowerCase()===e);
+  if(student) return { kind:'student', account:student };
+  return null;
+}
+
+
+function resetRequestScreen(){
+  return `
+  <div class="auth-outer">
+    <div class="auth-card" style="grid-template-columns:1fr;">
+      <div class="auth-form" style="max-width:380px; margin:0 auto;">
+        <div class="auth-logo">${LOGO_SVG}${brandName()}</div>
+        <button class="auth-link auth-back" id="back-to-login">← Volver a iniciar sesión</button>
+        <div class="eyebrow" style="margin-bottom:8px;">Recuperar contraseña</div>
+        <p class="helptext">Al ingresar el correo se envía un enlace para crear una contraseña nueva.</p>
+        <label>Correo electrónico</label>
+        <input type="email" id="reset-email" placeholder="nombre@correo.com">
+        <button class="btn wide" id="send-reset-link-btn">Enviar enlace</button>
+        <div class="auth-error" id="reset-msg"></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function resetNewPassScreen(){
+  return `
+  <div class="auth-outer">
+    <div class="auth-card" style="grid-template-columns:1fr;">
+      <div class="auth-form" style="max-width:380px; margin:0 auto;">
+        <div class="auth-logo">${LOGO_SVG}${brandName()}</div>
+        <div class="eyebrow" style="margin-bottom:8px;">Crea una nueva contraseña</div>
+        <label>Nueva contraseña</label>
+        <input type="password" id="reset-newpass" placeholder="••••••••">
+        <button class="btn wide" id="save-newpass-btn">Guardar contraseña</button>
+        <div class="auth-error" id="reset-newpass-msg"></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function loginScreen(){
+  return `
+  <div class="auth-outer">
+    <div class="auth-card">
+      <div class="auth-illust">
+        <h2>¡Bienvenido/a!</h2>
+        <p>Tu espacio de acompañamiento académico entre pares.</p>
+        ${authIllustration()}
+      </div>
+      <div class="auth-form">
+        <div class="auth-logo">${LOGO_SVG}${brandName()}</div>
+        <label>Correo electrónico</label>
+        <input type="email" id="login-email" placeholder="nombre@correo.com">
+        <label>Contraseña</label>
+        <input type="password" id="login-password" placeholder="••••••••">
+        <div class="auth-forgot"><button class="auth-link" id="forgot-btn">¿Contraseña olvidada?</button></div>
+        <div class="save-msg" id="forgot-msg"></div>
+        <button class="btn wide" id="login-btn">Iniciar sesión</button>
+        <div class="auth-error" id="login-msg"></div>
+        <div class="auth-bottom">¿No tienes cuenta? <button class="auth-link" id="go-register">Regístrate aquí</button></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function registerScreen(){
+  return `
+  <div class="auth-outer">
+    <div class="auth-card">
+      <div class="auth-illust">
+        <h2>Únete a PeerUp</h2>
+        <p>Estos datos ayudan a que tu tutor/a te conozca mejor desde el inicio.</p>
+        ${authIllustration()}
+      </div>
+      <div class="auth-form">
+        <div class="auth-logo">${LOGO_SVG}${brandName()}</div>
+        <button class="auth-link auth-back" id="back-to-login">← Volver a iniciar sesión</button>
+        <label>Nombre completo</label><input type="text" id="r-name" placeholder="Ej. Camila Rojas">
+        <label>Correo institucional</label>
+        <div class="email-suggest-wrap">
+          <input type="email" id="r-email" placeholder="tunombre@puce.edu.ec" autocomplete="off">
+          <div class="email-suggest-item" id="r-email-suggest-box" style="display:none;"></div>
+        </div>
+        <label>Contraseña</label>
+        <input type="password" id="r-password" placeholder="Crea una contraseña">
+        <div class="row">
+          <div><label>Carrera</label><input type="text" id="r-career" placeholder="Ej. Enfermería"></div>
+          <div><label>Semestre que cursas</label><input type="text" id="r-semester" placeholder="Ej. 2.° semestre"></div>
+        </div>
+        <label>Periodo académico actual</label>
+        <input type="text" id="r-period" placeholder="Ej. ${suggestedPeriod()}">
+        <label>¿En qué materia(s) necesitas más apoyo?</label><input type="text" id="r-subjects" placeholder="Ej. Cálculo I, Economía">
+        <div class="row">
+          <div><label>¿Repites alguna materia este semestre?</label><select id="r-repeat"><option value="No">No</option><option value="Sí">Sí</option></select></div>
+          <div><label>¿Cuál(es)? (si aplica)</label><input type="text" id="r-repeat-which" placeholder="Opcional"></div>
+        </div>
+        <label>Modalidad que prefieres para tus tutorías</label>
+        <select id="r-modality"><option value="Virtual">Virtual</option><option value="Presencial">Presencial</option><option value="Mixta">Mixta</option></select>
+        <button class="btn wide" id="register-btn">Registrarme e iniciar sesión</button>
+        <div class="auth-error" id="register-msg"></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function miniTopbar(){
+  return `<div class="mini-topbar"><div class="brand">${LOGO_SVG}${brandName()}</div>
+    <button class="btn ghost small" id="exit-role">Cerrar sesión</button></div>`;
+}
+
+/* ---------- TUTOR / MENTOR SHELL ---------- */
+const TUTOR_TABS = [['inicio','Inicio'],['sesiones','Sesiones'],['plan','Plan semestral'],['materias','Materias'],['tablon','Tablón'],['seguimiento','Seguimiento'],['correo','Correo'],['cuenta','Mi cuenta'],['notas','Notas privadas']];
+
+function topbar(){
+  const d = state.data;
+  const readOnly = state.tutorReadOnlyMode;
+  return `
+  <div class="topbar">
+    <div class="brand">
+      ${LOGO_SVG}${brandName()}
+      ${readOnly ? `<span class="pill grey" style="margin-left:6px;">Modo solo lectura</span>` : `<span class="pill grey" style="margin-left:6px;">${tutorFirstName()}</span>`}
+    </div>
+    <div class="student-picker">
+      <select class="picker" id="student-select">
+        ${d.students.map(s=>`<option value="${s.id}" ${s.id===state.tutorStudentId?'selected':''}>${s.name}</option>`).join('') || '<option>Sin estudiantes aún</option>'}
+      </select>
+      ${!readOnly ? `<button class="icon-btn" id="add-student-btn" title="Añadir estudiante">＋</button>` : ''}
+      ${!readOnly && d.students.length ? `<button class="btn small ghost" id="delete-student-btn" title="Eliminar estudiante">Eliminar</button>` : ''}
+      ${d.students.length ? `<button class="btn small ghost" id="preview-as-student-btn" title="Ver como estudiante">Vista estudiante</button>` : ''}
+    </div>
+    <button class="btn ghost small" id="toggle-readonly-btn">${readOnly ? 'Volver a editar' : 'Modo solo lectura'}</button>
+    <button class="btn ghost small" id="exit-role">Cerrar sesión</button>
+  </div>
+  ${!readOnly && state.showAddStudent ? addStudentPanel() : ''}
+  `;
+}
+
+function addStudentPanel(){
+  return `
+  <div class="panel">
+    <div class="eyebrow">Nuevo estudiante</div>
+    <div class="row">
+      <div><label>Nombre completo</label><input type="text" id="ns-name" placeholder="Ej. Carla Puente"></div>
+      <div><label>Carrera</label><input type="text" id="ns-career" placeholder="Ej. Psicología"></div>
+    </div>
+    <div class="row">
+      <div><label>Correo</label>
+        <div class="email-suggest-wrap">
+          <input type="email" id="ns-email" placeholder="tunombre@puce.edu.ec" autocomplete="off">
+          <div class="email-suggest-item" id="ns-email-suggest-box" style="display:none;"></div>
+        </div>
+      </div>
+      <div><label>Contraseña de acceso</label><input type="text" id="ns-password" placeholder="Crea una contraseña"></div>
+    </div>
+    <div class="row">
+      <div><label>Semestre</label><input type="text" id="ns-semester" placeholder="Ej. 3.° semestre"></div>
+      <div><label>Materias de apoyo (separadas por coma)</label><input type="text" id="ns-subjects" placeholder="Ej. Estadística, Microeconomía"></div>
+    </div>
+    <div class="row">
+      <div><label>Modalidad</label><select id="ns-modality"><option value="Virtual">Virtual</option><option value="Presencial">Presencial</option><option value="Mixta">Mixta</option></select></div>
+      <div><label>Frecuencia habitual</label><input type="text" id="ns-frequency" placeholder="Ej. Lunes 15:00"></div>
+    </div>
+    <div class="row">
+      <div><label>¿Repite alguna materia?</label><select id="ns-repeat"><option value="No">No</option><option value="Sí">Sí</option></select></div>
+      <div><label>¿Cuál(es)? (si aplica)</label><input type="text" id="ns-repeat-which" placeholder="Ej. Estadística"></div>
+    </div>
+    <label>Periodo académico actual</label>
+    <input type="text" id="ns-period" placeholder="Ej. ${suggestedPeriod()}">
+    <button class="btn" id="save-student">Guardar estudiante</button>
+    <div class="save-msg" id="student-msg"></div>
+  </div>`;
+}
+
+function tutorLayout(){
+  const readOnly = state.tutorReadOnlyMode;
+  ensureStudentBuckets(state.tutorStudentId);
+  const tabs = readOnly ? TUTOR_TABS.filter(([id])=>id!=='notas' && id!=='correo') : TUTOR_TABS;
+  if(readOnly && (state.tab==='notas' || state.tab==='correo')) state.tab='inicio';
+  return `<div class="layout">
+    <div class="tabs">${tabs.map(([id,label])=>`<button data-tab="${id}" class="${state.tab===id?'active':''}">${label}</button>`).join('')}</div>
+    <div>${tutorTab(readOnly)}</div>
+  </div>`;
+}
+
+function tutorTab(readOnly){
+  switch(state.tab){
+    case 'inicio': return tutorInicio(readOnly);
+    case 'sesiones': return tutorSesiones(readOnly);
+    case 'plan': return tutorPlan(readOnly);
+    case 'cuenta': return tutorCuenta(readOnly);
+    case 'materias': return tutorMaterias(readOnly);
+    case 'tablon': return tutorTablon(readOnly);
+    case 'seguimiento': return tutorSeguimiento(readOnly);
+    case 'correo': return tutorCorreo(readOnly);
+    case 'notas': return tutorNotas();
+    default: return '';
+  }
+}
+
+function currentStudent(){ return state.data.students.find(s=>s.id===state.tutorStudentId); }
+
+function tutorInicio(readOnly){
+  const d = state.data, id = state.tutorStudentId, s = currentStudent();
+  if(!s) return `<div class="panel"><div class="empty">Todavía no hay estudiantes: añade el primero para empezar.</div></div>`;
+  const sessions = d.sessions[id];
+  const lastSession = sessions[sessions.length-1];
+  const next = d.nextSession[id] || {};
+  return `
+  ${readOnly ? `<p class="helptext" style="margin-bottom:10px;">Modo solo lectura activado: así se ve para quien supervisa el acompañamiento. Todo puede revisarse excepto las notas privadas y el correo; no es posible editar nada mientras este modo esté activo.</p>` : ''}
+  <div class="panel">
+    <div class="eyebrow">Estudiante</div>
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
+      <div><h2>${s.name}</h2><div class="item-meta">${s.career} · ${s.semester}${s.period ? ' · Periodo '+s.period : ''} · ${s.subjects}</div>
+      ${s.repeats==='Sí' ? `<div style="margin-top:6px;"><span class="pill amber">Repite: ${s.repeatsWhich||'materia sin especificar'}</span></div>` : ''}</div>
+      <div style="text-align:right;"><div class="eyebrow">Modalidad</div><div>${s.modality}</div></div>
+    </div>
+    ${!readOnly ? `<button class="btn small ghost" id="toggle-edit-student-info" style="margin-top:12px;">${state.editingStudentInfo ? 'Cancelar edición' : 'Editar información del estudiante'}</button>` : ''}
+  </div>
+  ${!readOnly && state.editingStudentInfo ? `
+  <div class="panel">
+    <div class="eyebrow">Información registrada por el estudiante</div>
+    <p class="helptext">Estos son los datos que el estudiante completó al registrarse; pueden corregirse aquí si hace falta.</p>
+    <div class="row">
+      <div><label>Nombre completo</label><input type="text" id="esi-name" value="${s.name}"></div>
+      <div><label>Correo</label><input type="email" id="esi-email" value="${s.email||''}"></div>
+    </div>
+    <div class="row">
+      <div><label>Carrera</label><input type="text" id="esi-career" value="${s.career||''}"></div>
+      <div><label>Semestre</label><input type="text" id="esi-semester" value="${s.semester||''}"></div>
+    </div>
+    <label>Periodo académico</label><input type="text" id="esi-period" value="${s.period||''}" placeholder="Ej. 2026-02">
+    <label>Materias de apoyo (separadas por coma)</label><input type="text" id="esi-subjects" value="${s.subjects||''}">
+    <div class="row">
+      <div><label>¿Repite alguna materia?</label><select id="esi-repeat"><option value="No" ${s.repeats!=='Sí'?'selected':''}>No</option><option value="Sí" ${s.repeats==='Sí'?'selected':''}>Sí</option></select></div>
+      <div><label>¿Cuál(es)? (si aplica)</label><input type="text" id="esi-repeat-which" value="${s.repeatsWhich||''}"></div>
+    </div>
+    <div class="row">
+      <div><label>Modalidad</label><select id="esi-modality">
+        <option value="Virtual" ${s.modality==='Virtual'?'selected':''}>Virtual</option>
+        <option value="Presencial" ${s.modality==='Presencial'?'selected':''}>Presencial</option>
+        <option value="Mixta" ${s.modality==='Mixta'?'selected':''}>Mixta</option>
+      </select></div>
+      <div><label>Frecuencia habitual</label><input type="text" id="esi-frequency" value="${s.frequency||''}"></div>
+    </div>
+    <button class="btn" id="save-student-info">Guardar cambios</button>
+    <div class="save-msg" id="student-info-msg"></div>
+  </div>` : ''}
+  <div class="grid2">
+    <div class="panel">
+      <div class="eyebrow">Última sesión</div>
+      ${lastSession ? `<div class="item-title">${lastSession.topic}</div><div class="item-meta">${lastSession.date}</div>
+        <div class="item-body">${lastSession.agreement}</div>` : `<div class="empty">Todavía no hay sesiones registradas.</div>`}
+      <button class="btn small ghost" data-tab="sesiones" style="margin-top:14px;">Ver todas las sesiones →</button>
+    </div>
+    <div class="panel">
+      <div class="eyebrow">Estado general</div>
+      ${Object.entries(d.semaphore[id]).map(([area,status])=>`<div class="flex-between" style="padding:6px 0;"><span style="font-size:13.5px;">${area}</span>${pillFor(status)}</div>`).join('') || '<div class="empty">Sin áreas registradas.</div>'}
+    </div>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">Próxima sesión</div>
+    ${!readOnly ? `
+    <div class="row3">
+      <div><label>Fecha</label><input type="date" id="ns-next-date" value="${next.date||''}"></div>
+      <div><label>Hora</label><input type="time" id="ns-next-time" value="${next.time||''}"></div>
+      <div><label>Modalidad</label><select id="ns-next-modality">
+        <option value="Virtual" ${next.modality==='Virtual'?'selected':''}>Virtual</option>
+        <option value="Presencial" ${next.modality==='Presencial'?'selected':''}>Presencial</option>
+      </select></div>
+    </div>
+    <label>Nota para el estudiante (opcional)</label><textarea id="ns-next-note" placeholder="Ej. Trae tus apuntes de derivadas.">${next.note||''}</textarea>
+    <button class="btn small" id="save-next-session">Guardar próxima sesión</button>
+    <div class="save-msg" id="next-session-msg"></div>` :
+    (next.date ? `<div class="item-body">${fmtDateLong(next.date)} · ${next.time||''} · ${next.modality}</div>` : `<div class="empty">Sin próxima sesión agendada.</div>`)}
+  </div>
+  ${!readOnly ? `
+  <div class="panel">
+    <div class="eyebrow">Registrar algo nuevo</div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <button class="btn" data-tab="sesiones">＋ Registrar sesión</button>
+      <button class="btn ghost" data-tab="materias">＋ Subir a una materia</button>
+      <button class="btn ghost" data-tab="notas">＋ Nota rápida</button>
+    </div>
+  </div>` : ''}`;
+}
+
+function tutorSesiones(readOnly){
+  const d = state.data, id = state.tutorStudentId;
+  return `
+  ${!readOnly ? `
+  <div class="panel">
+    <div class="eyebrow">Nueva sesión: antes, durante y después</div>
+    <div class="row"><div><label>Fecha</label><input type="date" id="s-date"></div><div><label>Tema</label><input type="text" id="s-topic" placeholder="Ej. Regla de la cadena"></div></div>
+    <label>Antes: qué revisaste o preparaste</label><textarea id="s-before"></textarea>
+    <label>Durante: qué trabajaron juntos (esto lo verá el estudiante)</label><textarea id="s-during"></textarea>
+    <label>Después: acuerdo (esto lo verá el estudiante)</label><textarea id="s-agreement"></textarea>
+    <div class="row">
+      <div><label>Área / materia</label><input type="text" id="s-area" placeholder="Ej. Cálculo I"></div>
+      <div><label>Semáforo de esta área</label><select id="s-semaphore"><option value="green">En progreso</option><option value="amber">Necesita atención</option><option value="red">Requiere apoyo</option></select></div>
+    </div>
+    <label>Foto de la reunión (opcional: captura de Zoom/WhatsApp, para el informe final, máx. 5 MB)</label>
+    <div class="filebox"><input type="file" id="s-photo-file" accept="image/*"><div>Toca para adjuntar una foto</div><div class="fname"></div></div>
+    <button class="btn" id="save-session">Guardar sesión</button>
+    <div class="save-msg" id="session-msg"></div>
+  </div>` : ''}
+  <div class="panel">
+    <div class="eyebrow">Historial</div>
+    <div class="card-list">
+      ${d.sessions[id].slice().reverse().map(s=>`
+        <div class="item">
+          <div class="flex-between"><div class="item-title">${s.topic}</div><div class="item-meta">${s.date}</div></div>
+          <div class="item-body"><b>Antes:</b> ${s.before}<br><b>Durante:</b> ${s.during}</div>
+          <div style="margin-top:8px;"><span class="pill grey">${s.agreement}</span></div>
+          ${filePreviewHtml(s.photoName, s.photoData)}
+        </div>`).join('') || '<div class="empty">Sin sesiones aún.</div>'}
+    </div>
+  </div>`;
+}
+
+function currentWeekControl(id, readOnly){
+  const week = state.data.currentWeek[id] || 1;
+  if(readOnly) return `<span class="pill blue">Semana ${week} de 16</span>`;
+  return `
+  <div style="display:flex; align-items:center; gap:8px;">
+    <span class="item-meta">Estamos en la</span>
+    <select class="picker" id="current-week-select" style="padding:6px 10px; font-size:12.5px;">
+      ${Array.from({length:16},(_,i)=>i+1).map(w=>`<option value="${w}" ${w===week?'selected':''}>Semana ${w}</option>`).join('')}
+    </select>
+  </div>`;
+}
+
+function tutorPlan(readOnly){
+  const d = state.data, id = state.tutorStudentId;
+  const blocks = d.plan[id] || defaultPlanBlocks();
+  const weeks = Array.from({length:16}, (_,i)=>i+1);
+  const rda = {1:1,2:1,3:1,4:1,5:1,6:2,7:2,8:2,9:2,10:2,11:3,12:3,13:3,14:3,15:3,16:0};
+  const nowWeek = d.currentWeek[id] || 1;
+  if(!readOnly && state.planEditing){
+    return `
+    <div class="panel">
+      <div class="flex-between">
+        <div class="eyebrow">Plan semestral: 16 semanas (editando)</div>
+        ${currentWeekControl(id, readOnly)}
+      </div>
+      <div class="semweek-track">${weeks.map(w=>`<div class="semweek ${rda[w]?'rda':''} ${w===nowWeek?'now':''}"><span>${w}</span></div>`).join('')}</div>
+      <div style="height:22px;"></div>
+      <div id="plan-blocks-edit">
+        ${blocks.map((b,i)=>`
+        <div class="plan-block" data-block-index="${i}">
+          <label>Etiqueta</label><input type="text" class="plan-label-input" value="${b.label}">
+          <label>Descripción</label><textarea class="plan-text-input">${b.text}</textarea>
+          <button class="btn small ghost danger-ish" data-del-plan-block="${i}" style="margin-top:8px;">✕ Quitar bloque</button>
+        </div>`).join('')}
+      </div>
+      <button class="btn ghost small" id="add-plan-block" style="margin-top:14px;">＋ Añadir bloque</button>
+      <div style="margin-top:14px;">
+        <button class="btn" id="save-plan">Guardar plan</button>
+        <button class="btn ghost" id="cancel-plan-edit" style="margin-left:8px;">Cancelar</button>
+      </div>
+      <div class="save-msg" id="plan-msg"></div>
+    </div>`;
+  }
+  return `
+  <div class="panel">
+    <div class="flex-between">
+      <div class="eyebrow">Plan semestral: 16 semanas</div>
+      ${!readOnly ? `<button class="btn small ghost" id="edit-plan">Editar plan</button>` : ''}
+    </div>
+    <p class="item-meta">Para un estudiante de 2.° semestre en adelante: sin sesión de orientación de campus, empieza directo con diagnóstico académico.</p>
+    <div class="flex-between" style="margin-top:10px;">${currentWeekControl(id, readOnly)}<span></span></div>
+    <div class="semweek-track">${weeks.map(w=>`<div class="semweek ${rda[w]?'rda':''} ${w===nowWeek?'now':''}"><span>${w}</span></div>`).join('')}</div>
+    <div style="height:20px;"></div>
+    ${blocks.map(b=>`<div class="plan-block"><div class="plan-block-label">${b.label}</div><p class="item-body">${b.text}</p></div>`).join('') || '<div class="empty">Sin bloques todavía.</div>'}
+  </div>`;
+}
+
+function tutorCuenta(readOnly){
+  const acc = state.data.accounts.tutor;
+  if(readOnly){
+    return `
+    <div class="panel">
+      <div class="eyebrow">Cuenta</div>
+      <div class="item-title">${acc.name}</div>
+      <div class="item-meta">${acc.email}</div>
+    </div>`;
+  }
+  return `
+  <div class="panel">
+    <div class="eyebrow">Mis datos</div>
+    <p class="helptext">Este nombre es el que ve el estudiante en la plataforma y en los correos.</p>
+    <label>Nombre completo</label><input type="text" id="cta-name" value="${acc.name}" placeholder="Ej. Francesca Cabezas Pereira">
+    <label>Correo</label><input type="email" id="cta-email" value="${acc.email}">
+    <label>Nueva contraseña (dejar en blanco para no cambiarla)</label><input type="password" id="cta-password" placeholder="••••••••">
+    <button class="btn" id="save-tutor-account">Guardar cambios</button>
+    <div class="save-msg" id="cuenta-msg"></div>
+  </div>`;
+}
+
+/* ---------- MATERIAS (per subject, RDA1/2/3) — shared by tutor & student views ---------- */
+function postsBlock(studentId, opts){
+  const d = state.data;
+  const posts = d.posts[studentId] || [];
+  const canPost = opts.canManage || opts.canUpload; // tutor or the student themself
+  return `
+  <div class="panel">
+    <div class="eyebrow">Tablón</div>
+    ${canPost ? `
+    <textarea id="post-text" placeholder="Escribe una publicación para el tablón... (ej. un aviso, una pregunta, un recordatorio)"></textarea>
+    <button class="btn small" id="add-post-btn">Publicar</button>
+    <div class="save-msg" id="post-msg"></div>` : ''}
+    <div class="card-list" style="margin-top:${canPost?'14px':'0'};">
+      ${posts.length ? posts.slice().reverse().map(p=>{
+        const canManagePost = opts.canManage || p.authorId===state.currentUserId;
+        const isEditingPost = state.editingPostId===p.id;
+        return `
+      <div class="item">
+        <div class="flex-between"><div class="item-title">${p.author}</div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <div class="item-meta">${new Date(p.date).toLocaleString('es-EC',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</div>
+            ${canManagePost ? `<div class="kebab-wrap">
+              <button class="kebab-btn" data-kebab-toggle="post-${p.id}">⋮</button>
+              <div class="kebab-menu" id="kebab-post-${p.id}">
+                <button data-edit-post="${p.id}">Editar</button>
+                <button class="danger" data-del-post="${p.id}">Eliminar</button>
+              </div>
+            </div>` : ''}
+          </div>
+        </div>
+        ${isEditingPost ? `
+          <textarea id="edit-post-text-${p.id}" style="margin-top:8px;">${p.text}</textarea>
+          <div style="display:flex; gap:8px; margin-top:6px;">
+            <button class="btn small" data-save-post-edit="${p.id}">Guardar</button>
+            <button class="btn small ghost" data-cancel-post-edit="${p.id}">Cancelar</button>
+          </div>
+        ` : `<div class="item-body">${p.text}</div>`}
+        <div style="margin-top:10px; padding-left:12px; border-left:2px solid var(--line);">
+          ${(p.comments||[]).map(c=>{
+            const canManageComment = opts.canManage || c.authorId===state.currentUserId;
+            const isEditingComment = state.editingCommentId===c.id;
+            return `<div style="margin-bottom:8px;">
+              <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:6px;">
+                <div style="font-size:12.5px; flex:1;">${isEditingComment ? '' : `<b>${c.author}:</b> ${c.text}`}</div>
+                ${canManageComment ? `<div class="kebab-wrap">
+                  <button class="kebab-btn" data-kebab-toggle="comment-${c.id}">⋮</button>
+                  <div class="kebab-menu" id="kebab-comment-${c.id}">
+                    <button data-edit-comment="${c.id}">Editar</button>
+                    <button class="danger" data-del-comment-item="${c.id}">Eliminar</button>
+                  </div>
+                </div>` : ''}
+              </div>
+              ${isEditingComment ? `
+                <div style="display:flex; gap:6px; margin-top:4px;">
+                  <input type="text" id="edit-comment-text-${c.id}" value="${c.text}" style="flex:1;">
+                  <button class="btn small" data-save-comment-edit="${c.id}">Guardar</button>
+                  <button class="btn small ghost" data-cancel-comment-edit="${c.id}">Cancelar</button>
+                </div>` : ''}
+            </div>`;
+          }).join('')}
+          <div style="display:flex; gap:6px; margin-top:6px;">
+            <input type="text" id="comment-input-${p.id}" placeholder="Añadir comentario…" style="flex:1;">
+            <button class="btn small ghost" data-add-comment="${p.id}">Enviar</button>
+          </div>
+        </div>
+      </div>`;
+      }).join('') : '<div class="empty">Aún no hay publicaciones en el tablón.</div>'}
+    </div>
+  </div>`;
+}
+
+function subjectsBlock(studentId, opts){
+  const d = state.data;
+  const subjects = d.subjects[studentId] || [];
+  const manageForm = opts.canManage ? `
+  <div class="panel">
+    <div class="eyebrow">Añadir materia</div>
+    <div class="row">
+      <div><label>Nombre de la materia</label><input type="text" id="subj-name" placeholder="Ej. Cálculo I"></div>
+      <div><label>Modalidad que prefieres para esta materia</label><select id="subj-modality">
+        <option value="Virtual">Virtual</option><option value="Presencial">Presencial</option><option value="Mixta">Mixta</option>
+      </select></div>
+    </div>
+    <button class="btn" id="add-subject-btn">＋ Añadir materia</button>
+    <div class="save-msg" id="subject-msg"></div>
+  </div>` : '';
+  const helptext = opts.canUpload ? `<p class="helptext" style="margin:-6px 0 14px;">Los archivos de cada RDA pueden subirse y verse aquí, tanto por ${tutorFirstName()} como por el estudiante.</p>` : '';
+  const cards = subjects.length ? subjects.map(sub=>subjectCard(sub, studentId, opts)).join('') :
+    `<div class="panel"><div class="empty">${opts.canManage ? 'Aún no has añadido materias: usa el formulario de arriba.' : `${tutorFirstName()} todavía no ha añadido materias aquí.`}</div></div>`;
+  return manageForm + helptext + cards;
+}
+
+function subjectCard(sub, studentId, opts){
+  ensureSubjectBucket(studentId, sub.id);
+  const files = state.data.subjectFiles[studentId][sub.id];
+  const activeRda = state.activeSubjectRda[sub.id] || 'rda1';
+  return `
+  <div class="panel subject-card">
+    <div class="flex-between">
+      <h3>${sub.name} <span class="pill blue" style="margin-left:6px; vertical-align:middle;">${sub.modality||'Virtual'}</span></h3>
+      ${opts.canManage ? `<button class="icon-btn danger-ish" data-del-subject="${sub.id}" title="Eliminar materia">✕</button>` : ''}
+    </div>
+    <div class="rda-tabs">${RDA_KEYS.map(r=>`<button data-rda-tab="${sub.id}|${r}" class="${activeRda===r?'active':''}">${rdaLabel(r)}</button>`).join('')}</div>
+    ${rdaContent(sub, files[activeRda], activeRda, opts)}
+  </div>`;
+}
+
+function rdaContent(sub, items, rdaKey, opts){
+  const canUpload = opts.canUpload, canManageFiles = opts.canManage;
+  return `
+  ${canUpload ? `
+  <div class="rda-upload">
+    <label>Título</label><input type="text" id="rf-title-${sub.id}" placeholder="Ej. Guía de ejercicios">
+    <label>Nota (opcional)</label><textarea id="rf-note-${sub.id}"></textarea>
+    <label>Archivo(s) (opcional, incluye PDF, máx. 5 MB cada uno, puedes elegir varios)</label>
+    <div class="filebox"><input type="file" id="rf-file-${sub.id}" multiple><div>Toca para adjuntar</div><div class="fname"></div></div>
+    <button class="btn small" data-upload-rda="${sub.id}|${rdaKey}" style="margin-top:10px;">Subir a ${rdaLabel(rdaKey)}</button>
+    <div class="save-msg" id="rf-msg-${sub.id}"></div>
+  </div>` : ''}
+  <div class="card-list" style="margin-top:10px;">
+    ${items && items.length ? items.slice().reverse().map(f=>{
+      const canDelFile = canManageFiles || f.byId===state.currentUserId;
+      return `
+      <div class="item"><div class="flex-between"><div class="item-title">${f.title}</div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <div class="item-meta">${f.date} · ${f.by}</div>
+          ${canDelFile ? `<div class="kebab-wrap">
+            <button class="kebab-btn" data-kebab-toggle="file-${f.id}">⋮</button>
+            <div class="kebab-menu" id="kebab-file-${f.id}">
+              <button class="danger" data-del-file="${f.id}|${f.storagePath||''}">Eliminar</button>
+            </div>
+          </div>` : ''}
+        </div>
+      </div>
+      ${f.note ? `<div class="item-body">${f.note}</div>` : ''}
+      ${filePreviewHtml(f.fileName, f.fileData, f.id)}
+      ${f.fileData ? `<button class="filelink" data-download-url="${f.fileData}" data-download-name="${f.fileName}" style="border:none; background:none; cursor:pointer; padding:0;">Descargar: ${f.fileName}</button>` : ''}
+      <div style="margin-top:10px; padding-left:12px; border-left:2px solid var(--line);">
+        ${(f.comments||[]).map(c=>{
+          const canManageComment = canManageFiles || c.authorId===state.currentUserId;
+          const isEditingComment = state.editingFileCommentId===c.id;
+          return `<div style="margin-bottom:8px;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:6px;">
+              <div style="font-size:12.5px; flex:1;">${isEditingComment ? '' : `<b>${c.author}:</b> ${c.text}`}</div>
+              ${canManageComment ? `<div class="kebab-wrap">
+                <button class="kebab-btn" data-kebab-toggle="filecomment-${c.id}">⋮</button>
+                <div class="kebab-menu" id="kebab-filecomment-${c.id}">
+                  <button data-edit-file-comment="${c.id}">Editar</button>
+                  <button class="danger" data-del-file-comment="${c.id}">Eliminar</button>
+                </div>
+              </div>` : ''}
+            </div>
+            ${isEditingComment ? `
+              <div style="display:flex; gap:6px; margin-top:4px;">
+                <input type="text" id="edit-file-comment-text-${c.id}" value="${c.text}" style="flex:1;">
+                <button class="btn small" data-save-file-comment-edit="${c.id}">Guardar</button>
+                <button class="btn small ghost" data-cancel-file-comment-edit="${c.id}">Cancelar</button>
+              </div>` : ''}
+          </div>`;
+        }).join('')}
+        <div style="display:flex; gap:6px; margin-top:6px;">
+          <input type="text" id="file-comment-input-${f.id}" placeholder="Añadir comentario…" style="flex:1;">
+          <button class="btn small ghost" data-add-file-comment="${f.id}">Enviar</button>
+        </div>
+      </div>
+      </div>`;
+    }).join('') : '<div class="empty">Nada subido aquí todavía.</div>'}
+  </div>`;
+}
+
+function tutorMaterias(readOnly){
+  return subjectsBlock(state.tutorStudentId, { canManage: !readOnly, canUpload: !readOnly });
+}
+
+function tutorTablon(readOnly){
+  return postsBlock(state.tutorStudentId, { canManage: !readOnly, canUpload: !readOnly });
+}
+
+function tutorSeguimiento(readOnly){
+  const d = state.data, id = state.tutorStudentId;
+  return `
+  ${!readOnly ? `
+  <div class="panel">
+    <div class="eyebrow">Semáforo por área</div>
+    <p class="helptext">Actualizarlo después de cada sesión ayuda a detectar patrones que se repiten.</p>
+    <div class="row"><div><label>Área</label><input type="text" id="sem-area" placeholder="Ej. Organización del tiempo"></div>
+    <div><label>Estado</label><select id="sem-status"><option value="green">En progreso</option><option value="amber">Necesita atención</option><option value="red">Requiere apoyo</option></select></div></div>
+    <button class="btn" id="save-semaphore">Actualizar</button>
+    <div class="save-msg" id="semaphore-msg"></div>
+  </div>` : ''}
+  <div class="panel">
+    <div class="eyebrow">Estado actual</div>
+    ${Object.entries(d.semaphore[id]).map(([area,status])=>`
+      <div class="flex-between" style="padding:8px 0; border-top:1px solid var(--line);">
+        <span>${area}</span>
+        ${readOnly ? pillFor(status) : `<select class="picker sem-edit-select" data-sem-area="${encodeURIComponent(area)}" style="padding:5px 10px; font-size:12.5px;">
+          <option value="green" ${status==='green'?'selected':''}>En progreso</option>
+          <option value="amber" ${status==='amber'?'selected':''}>Necesita atención</option>
+          <option value="red" ${status==='red'?'selected':''}>Requiere apoyo</option>
+        </select>`}
+      </div>`).join('') || '<div class="empty">Sin áreas aún.</div>'}
+  </div>`;
+}
+
+function emailStatusPill(status){
+  if(status==='enviado') return `<span class="pill green">Enviado</span>`;
+  if(status==='falló') return `<span class="pill red">Falló el envío</span>`;
+  if(status==='pendiente') return `<span class="pill amber">Enviando…</span>`;
+  return `<span class="pill grey">Sin conectar aún</span>`;
+}
+
+function tutorCorreo(readOnly){
+  const log = state.data.emailLog || [];
+  const cfg = state.data.emailjsConfig || {};
+  const connected = emailjsConfigured();
+  return `
+  <div class="panel">
+    <div class="flex-between">
+      <div class="eyebrow">Envío automático de correos</div>
+      ${connected ? `<span class="pill green">Conectado con EmailJS</span>` : `<span class="pill amber">Aún no conectado</span>`}
+    </div>
+    <p class="helptext">PeerUp envía automáticamente dos correos: uno de bienvenida al registrar un estudiante y un código de verificación si se olvida la contraseña. ${connected ? 'Como EmailJS ya está conectado, esos correos salen solos.' : 'Al conectar EmailJS abajo, esos correos saldrán solos; mientras tanto, quedan listos en el historial para abrirlos y enviarlos con un clic.'} Cualquier otra comunicación puede redactarse manualmente más abajo.</p>
+  </div>
+  ${!readOnly ? `
+  <div class="panel">
+    <div class="eyebrow">Conectar EmailJS ${connected ? '(conectado)' : ''}</div>
+    <p class="helptext">Crea una cuenta gratis en <a href="https://www.emailjs.com" target="_blank" style="color:var(--accent); font-weight:700;">emailjs.com</a> y busca cada código en estos tres lugares del panel:</p>
+    <p class="helptext">· <b>Public Key</b> → pestaña "Account" → "General" (a veces aparece como "User ID" en tutoriales viejos, es lo mismo).<br>
+    · <b>Service ID</b> → pestaña "Email Services", después de conectar la cuenta de Gmail (empieza con <code>service_</code>).<br>
+    · <b>Template ID</b> → pestaña "Email Templates", al crear una plantilla (empieza con <code>template_</code>).</p>
+    <p class="helptext">El paso que más se olvida: dentro de la plantilla, en la pestaña "Settings" del editor (no en el cuerpo del mensaje), hay que escribir <code>{{to_email}}</code> en el campo <b>"To Email"</b>. Si ese campo queda vacío, el correo nunca sale aunque los tres códigos estén bien. El cuerpo del mensaje debe usar las variables <code>{{subject}}</code> y <code>{{message}}</code>.</p>
+    <div class="row3">
+      <div><label>Public Key</label><input type="text" id="ej-public" placeholder="Ej. AbCdEfGhIjKl" value="${cfg.publicKey||''}"></div>
+      <div><label>Service ID</label><input type="text" id="ej-service" placeholder="Ej. service_xxxx" value="${cfg.serviceId||''}"></div>
+      <div><label>Template ID</label><input type="text" id="ej-template" placeholder="Ej. template_xxxx" value="${cfg.templateId||''}"></div>
+    </div>
+    <button class="btn small" id="save-emailjs-config">Guardar conexión</button>
+    <button class="btn small ghost" id="test-emailjs-config" style="margin-left:8px;">Enviar correo de prueba a mi correo</button>
+    <div class="save-msg" id="emailjs-msg"></div>
+  </div>` : ''}
+  ${!readOnly ? `
+  <div class="panel">
+    <div class="eyebrow">Redactar notificación manual</div>
+    <div class="row"><div><label>Para (correo)</label><input type="email" id="mail-to" placeholder="estudiante@correo.com" value="${currentStudent()?.email||''}"></div>
+    <div><label>Asunto</label><input type="text" id="mail-subject" placeholder="Ej. Nuevo material subido"></div></div>
+    <label>Mensaje</label><textarea id="mail-body" placeholder="Escribe el mensaje..."></textarea>
+    <button class="btn small" id="send-manual-mail">Enviar / añadir a correo saliente</button>
+    <div class="save-msg" id="mail-msg"></div>
+  </div>` : ''}
+  <div class="panel">
+    <div class="flex-between">
+      <div class="eyebrow">Historial (${log.length})</div>
+      ${!readOnly && log.length ? `<button class="btn small ghost" id="clear-email-log">Vaciar historial</button>` : ''}
+    </div>
+    <div class="card-list">
+      ${log.length ? log.map(e=>`
+        <div class="item">
+          <div class="flex-between"><div class="item-title">${e.subject}</div><div class="item-meta">${new Date(e.date).toLocaleString('es-EC',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</div></div>
+          <div class="item-meta">Para: ${e.to}</div>
+          <div style="margin:6px 0;">${emailStatusPill(e.status)}</div>
+          <div class="item-body">${e.body}</div>
+          <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap;">
+            ${e.status!=='enviado' ? `<a class="btn small ghost" href="${mailtoHref(e.to, e.subject, e.body)}" style="text-decoration:none;">Abrir en el correo</a>` : ''}
+            <button class="btn small ghost" data-copy-mail="${e.id}">Copiar</button>
+          </div>
+        </div>`).join('') : '<div class="empty">Aún no se ha generado ningún correo.</div>'}
+    </div>
+  </div>`;
+}
+
+function tutorNotas(){
+  const d = state.data, id = state.tutorStudentId;
+  return `
+  <div class="panel">
+    <div class="eyebrow">Notas privadas: no visibles para el estudiante</div>
+    <textarea id="n-text" placeholder="Ej. Le cuesta empezar cuando tiene muchas tareas acumuladas..."></textarea>
+    <button class="btn" id="save-note">Guardar nota</button>
+    <div class="save-msg" id="note-msg"></div>
+  </div>
+  <div class="panel">
+    <div class="eyebrow">Tus notas</div>
+    <div class="card-list">${d.notes[id].slice().reverse().map(n=>`<div class="item"><div class="item-body">${n}</div></div>`).join('') || '<div class="empty">Sin notas aún.</div>'}</div>
+  </div>`;
+}
+
+/* ---------- STUDENT PORTAL ---------- */
+function studentPortal(){
+  const d = state.data, s = d.students.find(x=>x.id===state.studentLoggedInId);
+  if(!s){ state.loggedIn=false; state.role=null; return authShell(); }
+  ensureStudentBuckets(s.id);
+  return `
+  <div class="student-shell">
+    <div class="classroom-banner" style="background:${s.color};">
+      <button class="logout" id="logout-btn">Cerrar sesión</button>
+      <div class="bmeta">${s.career}</div>
+      <h2>Hola, ${s.name.split(' ')[0]}</h2>
+      <div class="bsub">${s.semester} · ${s.modality}</div>
+      ${s.repeats==='Sí' ? `<div class="repeat-flag">Repite: ${s.repeatsWhich||'una materia'}</div>` : ''}
+    </div>
+    <div class="s-tabs">
+      <button data-stab="stream" class="${state.studentTab==='stream'?'active':''}">Novedades</button>
+      <button data-stab="materias" class="${state.studentTab==='materias'?'active':''}">Materias</button>
+    </div>
+    ${studentTabContent(s)}
+  </div>`;
+}
+
+function studentTabContent(s){
+  if(state.studentTab==='materias') return subjectsBlock(s.id, { canManage:false, canUpload:true });
+  return studentStream(s);
+}
+
+function nextSessionCard(s){
+  const d = state.data, next = d.nextSession[s.id];
+  if(!next || !next.date) return `
+  <div class="next-card">
+    <div class="eyebrow">Próximas reuniones</div>
+    <div class="empty">Todavía no hay una próxima sesión agendada.</div>
+  </div>`;
+  return `
+  <div class="next-card">
+    <div class="eyebrow">Próximas reuniones</div>
+    <div class="next-row">
+      <div class="next-item"><b>Fecha</b>${fmtDateLong(next.date)}</div>
+      <div class="next-item"><b>Hora</b>${next.time||'Por confirmar'}</div>
+      <div class="next-item"><b>Modalidad</b>${next.modality}</div>
+    </div>
+    ${next.note ? `<div class="item-body" style="margin-top:8px;">${next.note}</div>` : ''}
+  </div>`;
+}
+
+function dateGroupLabel(iso){
+  const d = new Date(iso+'T00:00:00'), today = new Date(); today.setHours(0,0,0,0);
+  const diffDays = Math.round((today - d) / 86400000);
+  if(diffDays<=0) return 'Hoy';
+  if(diffDays<=6) return 'Esta semana';
+  if(diffDays<=29) return 'Este mes';
+  return 'Antes';
+}
+
+function studentStream(s){
+  const d = state.data, id = s.id;
+  const materialFeed = [];
+  (d.subjects[id]||[]).forEach(sub=>{
+    const bucket = d.subjectFiles[id] && d.subjectFiles[id][sub.id];
+    if(!bucket) return;
+    RDA_KEYS.forEach(rk=>{
+      (bucket[rk]||[]).forEach(f=> materialFeed.push({ type:'material', date:f.date, data:f, subject:sub.name, rda:rdaLabel(rk) }));
+    });
+  });
+  let feed = [
+    ...(state.feedShowSessions!==false ? d.sessions[id].map(x=>({type:'session', date:x.date, data:x})) : []),
+    ...(state.feedShowMaterials!==false ? materialFeed : [])
+  ];
+  feed = feed.sort((a,b)=> b.date.localeCompare(a.date));
+
+  let lastGroup = null, groupedHtml = '';
+  feed.forEach(f=>{
+    const group = dateGroupLabel(f.date);
+    if(group !== lastGroup){ groupedHtml += `<div class="block-label" style="margin-top:${lastGroup?'20px':'6px'};">${group}</div>`; lastGroup = group; }
+    if(f.type==='session'){
+      groupedHtml += `<div class="stream-card"><div class="stream-head"><div class="stream-icon session">${ICON_CHAT}</div>
+        <div><div class="stream-title">${f.data.topic}</div><div class="stream-date"><span class="pill grey">Sesión</span> · ${fmtDate(f.date)}</div></div></div>
+        <div class="item-body">${f.data.during}</div>
+        <div style="margin-top:8px;"><span class="pill grey">Acuerdo: ${f.data.agreement}</span></div></div>`;
+    } else {
+      groupedHtml += `<div class="stream-card"><div class="stream-head"><div class="stream-icon material">${ICON_CLIP}</div>
+      <div><div class="stream-title">${f.data.title}</div><div class="stream-date"><span class="pill amber">Material</span> · ${f.subject} · ${f.rda} · ${fmtDate(f.date)} · subido por ${f.data.by}</div></div></div>
+      ${f.data.note ? `<div class="item-body">${f.data.note}</div>` : ''}
+      ${filePreviewHtml(f.data.fileName, f.data.fileData, f.data.id)}
+      ${f.data.fileData ? `<button class="filelink" data-download-url="${f.data.fileData}" data-download-name="${f.data.fileName}" style="border:none; background:none; cursor:pointer; padding:0;">Descargar: ${f.data.fileName}</button>` : ''}</div>`;
+    }
+  });
+
+  const postsOpts = state.previewAsStudent ? {canManage:false, canUpload:false}
+    : (state.role==='tutor' ? {canManage:true, canUpload:true} : {canManage:false, canUpload:true});
+
+  return `
+  ${nextSessionCard(s)}
+  ${postsBlock(id, postsOpts)}
+  <div class="eyebrow" style="margin:18px 0 8px;">Sesiones y materiales</div>
+  <div class="rda-tabs">
+    <button data-feed-toggle="sessions" class="${state.feedShowSessions!==false?'active':''}">Sesiones</button>
+    <button data-feed-toggle="materials" class="${state.feedShowMaterials!==false?'active':''}">Materiales</button>
+  </div>
+  ${groupedHtml || '<div class="empty">Todavía no hay novedades: pronto aparecerán aquí.</div>'}`;
+}
+
+/* ---------- handlers ---------- */
+function attachHandlers(){
+  document.querySelectorAll('.pdf-viewer[data-pdf-url]').forEach(el=>{
+    renderPdfViewer(el.id, el.dataset.pdfUrl);
+  });
+  document.querySelectorAll('[data-download-url]').forEach(b=>b.onclick=()=>{
+    downloadFile(b.dataset.downloadUrl, b.dataset.downloadName);
+  });
+  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ state.tab=b.dataset.tab; state.planEditing=false; render(); });
+  document.querySelectorAll('[data-stab]').forEach(b=>b.onclick=()=>{ state.studentTab=b.dataset.stab; render(); });
+  document.querySelectorAll('[data-feed-toggle]').forEach(b=>b.onclick=()=>{
+    const key = b.dataset.feedToggle;
+    if(key==='sessions') state.feedShowSessions = state.feedShowSessions===false ? true : false;
+    if(key==='materials') state.feedShowMaterials = state.feedShowMaterials===false ? true : false;
+    render();
+  });
+  document.querySelectorAll('[data-rda-tab]').forEach(b=>b.onclick=()=>{
+    const [subjId, rda] = b.dataset.rdaTab.split('|');
+    state.activeSubjectRda[subjId] = rda;
+    render();
+  });
+
+  const on = (id, fn) => { const el = document.getElementById(id); if(el) el.onclick = fn; };
+  const onChange = (id, fn) => { const el = document.getElementById(id); if(el) el.onchange = fn; };
+
+  /* ---- auth ---- */
+  on('go-register', ()=>{ state.authScreen='register'; render(); });
+  on('back-to-login', ()=>{ state.authScreen='login'; render(); });
+  on('forgot-btn', ()=>{ state.authScreen='reset-request'; render(); });
+  wireEmailSuggest('r-email');
+  wireEmailSuggest('ns-email');
+
+  on('send-reset-link-btn', async ()=>{
+    const email = val('reset-email');
+    if(!email){ msg('reset-msg','Escribe tu correo.', true); return; }
+    msg('reset-msg','Enviando...');
+    const redirectTo = window.location.href.split('#')[0].split('?')[0];
+    const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo });
+    if(error){ msg('reset-msg','No se pudo enviar el enlace: '+error.message, true); return; }
+    msg('reset-msg','Se envió un enlace a ese correo (revisa también spam). Puede tardar unos minutos.');
+  });
+
+  on('save-newpass-btn', async ()=>{
+    const pass = val('reset-newpass');
+    if(!pass){ msg('reset-newpass-msg','Escribe una contraseña.', true); return; }
+    const { error } = await sb.auth.updateUser({ password: pass });
+    if(error){ msg('reset-newpass-msg','No se pudo guardar: '+error.message, true); return; }
+    await sb.auth.signOut();
+    state.authScreen='login'; state.role=null; state.loggedIn=false;
+    render();
+  });
+
+  on('login-btn', async ()=>{
+    const email = val('login-email').toLowerCase(), pass = val('login-password');
+    if(!email || !pass){ msg('login-msg','Falta completar el correo y la contraseña.', true); return; }
+    msg('login-msg','Entrando...');
+    const { data, error } = await sb.auth.signInWithPassword({ email, password: pass });
+    if(error){ msg('login-msg','Correo o contraseña incorrectos.', true); return; }
+    const userId = data.user.id;
+    state.currentUserId = userId;
+    await sbFetchAppSettings();
+    const profile = await sbFetchProfile(userId);
+    if(!profile){ msg('login-msg','No se encontró tu perfil. Contacta a tu tutora.', true); await sb.auth.signOut(); return; }
+    if(profile.role==='tutor'){
+      state.data.accounts.tutor = { name: profile.name, email: profile.email };
+      state.data.students = await sbFetchAllStudents();
+      state.data.students.forEach(s=>ensureStudentBuckets(s.id));
+      state.loggedIn=true; state.role='tutor'; state.tab='inicio';
+      if(!state.tutorStudentId && state.data.students.length) state.tutorStudentId = state.data.students[0].id;
+      if(state.tutorStudentId) await loadStudentWorkspace(state.tutorStudentId);
+      render(); return;
+    }
+    const studentRow = await sbFetchStudentById(userId);
+    ensureStudentBuckets(userId);
+    state.data.students = state.data.students.filter(s=>s.id!==userId).concat(studentRow ? [studentRow] : []);
+    await loadStudentWorkspace(userId);
+    state.loggedIn=true; state.role='student'; state.studentLoggedInId=userId; state.studentTab='stream';
+    render();
+  });
+
+  on('toggle-readonly-btn', ()=>{ state.tutorReadOnlyMode = !state.tutorReadOnlyMode; render(); });
+
+  on('logout-btn', async ()=>{ await sb.auth.signOut(); state.loggedIn=false; state.role=null; state.studentLoggedInId=null; state.authScreen='login'; render(); });
+  on('exit-role', async ()=>{ await sb.auth.signOut(); state.loggedIn=false; state.role=null; state.studentLoggedInId=null; state.showAddStudent=false; state.tab='inicio'; state.authScreen='login'; state.previewAsStudent=false; state.tutorReadOnlyMode=false; render(); });
+  on('preview-as-student-btn', ()=>{ state.previewAsStudent=true; state.studentTab='stream'; render(); });
+  on('exit-preview', ()=>{ state.previewAsStudent=false; render(); });
+
+  on('delete-student-btn', async ()=>{
+    const id = state.tutorStudentId;
+    const s = currentStudentFor(id);
+    if(!s) return;
+    if(!confirm(`¿Eliminar a ${s.name} por completo? Esto borra su cuenta de acceso y todo su historial (sesiones, materias, archivos, tablón, notas). No se puede deshacer.`)) return;
+    const { data: sessionData } = await sb.auth.getSession();
+    const token = sessionData && sessionData.session && sessionData.session.access_token;
+    if(!token){ alert('Tu sesión expiró, vuelve a iniciar sesión.'); return; }
+    let result;
+    try{
+      const resp = await fetch(`${SUPABASE_URL}/functions/v1/delete-student`, {
+        method: 'POST',
+        headers: { 'Content-Type':'application/json', 'Authorization': `Bearer ${token}` },
+        body: JSON.stringify({ studentId: id })
+      });
+      result = await resp.json();
+      if(!resp.ok){ alert('No se pudo eliminar: '+(result.error || resp.status)); return; }
+    }catch(e){ alert('No se pudo eliminar: '+e.message); return; }
+    state.data.students = state.data.students.filter(x=>x.id!==id);
+    delete state.data.objectives[id]; delete state.data.sessions[id]; delete state.data.subjects[id];
+    delete state.data.subjectFiles[id]; delete state.data.semaphore[id]; delete state.data.notes[id];
+    delete state.data.plan[id]; delete state.data.nextSession[id]; delete state.data.currentWeek[id]; delete state.data.posts[id];
+    state.tutorStudentId = state.data.students.length ? state.data.students[0].id : null;
+    render();
+  });
+
+  on('register-btn', async ()=>{
+    const name=val('r-name'), email=val('r-email'), password=val('r-password'), career=val('r-career'), semester=val('r-semester'), subjectsText=val('r-subjects'),
+      modality=val('r-modality'), repeat=val('r-repeat'), repeatWhich=val('r-repeat-which'), period=val('r-period');
+    if(!name || !email || !password){ msg('register-msg','Completa al menos nombre, correo y contraseña.', true); return; }
+    msg('register-msg','Creando tu cuenta...');
+
+    const { data: signUpData, error: signUpError } = await sb.auth.signUp({ email, password });
+    if(signUpError){ msg('register-msg', signUpError.message || 'No se pudo crear la cuenta.', true); return; }
+    const userId = signUpData.user && signUpData.user.id;
+    if(!userId){ msg('register-msg','No se pudo crear la cuenta, intenta de nuevo.', true); return; }
+    state.currentUserId = userId;
+    await sbFetchAppSettings();
+
+    const { error: profileError } = await sb.from('profiles').insert({ id:userId, role:'student', name, email });
+    if(profileError){ msg('register-msg', 'La cuenta se creó pero hubo un problema guardando el perfil: '+profileError.message, true); return; }
+
+    const color = BANNER_COLORS[Math.floor(Math.random()*BANNER_COLORS.length)];
+    const { error: studentError } = await sb.from('students').insert({
+      id:userId, career, semester: semester||'Por definir', subjects_note: subjectsText||'Por definir', period: period||suggestedPeriod(),
+      modality: modality||'Virtual', frequency:`Por acordar con ${tutorFirstName()}`, color, repeats: repeat||'No', repeats_which: repeatWhich||''
+    });
+    if(studentError){ msg('register-msg', 'El perfil se creó pero hubo un problema guardando tus datos: '+studentError.message, true); return; }
+
+    ensureStudentBuckets(userId);
+    if(subjectsText){
+      const subjectNames = subjectsText.split(',').map(t=>t.trim()).filter(Boolean);
+      if(subjectNames.length){
+        const { error: subjErr } = await sb.from('subjects').insert(subjectNames.map(n=>({ student_id:userId, name:n, modality:'Virtual' })));
+        if(subjErr) console.error('seed subjects', subjErr);
+      }
+    }
+    await loadStudentWorkspace(userId);
+    if(email) await logEmail(email, `Bienvenida al programa de tutoría par - PeerUp`, welcomeEmailBody({name}));
+
+    state.data.students = state.data.students.filter(s=>s.id!==userId).concat([{
+      id:userId, name, email, career, semester: semester||'Por definir', subjects: subjectsText||'Por definir', period: period||suggestedPeriod(),
+      modality: modality||'Virtual', frequency:`Por acordar con ${tutorFirstName()}`, color, repeats: repeat||'No', repeatsWhich: repeatWhich||''
+    }]);
+
+    state.loggedIn=true; state.role='student'; state.studentLoggedInId = userId; state.studentTab='stream'; state.authScreen='login';
+    render();
+  });
+
+  /* ---- tutor shell ---- */
+  onChange('student-select', async (e)=>{ state.tutorStudentId = e.target.value; state.editingStudentInfo=false; await loadStudentWorkspace(state.tutorStudentId); render(); });
+  on('toggle-edit-student-info', ()=>{ state.editingStudentInfo = !state.editingStudentInfo; render(); });
+  on('save-student-info', async ()=>{
+    const s = currentStudent();
+    if(!s) return;
+    const name = val('esi-name') || s.name;
+    const email = val('esi-email');
+    const career = val('esi-career');
+    const semester = val('esi-semester');
+    const period = val('esi-period');
+    const subjectsText = val('esi-subjects');
+    const repeats = val('esi-repeat');
+    const repeatsWhich = val('esi-repeat-which');
+    const modality = val('esi-modality');
+    const frequency = val('esi-frequency');
+    const { error: e1 } = await sb.from('profiles').update({ name, email }).eq('id', s.id);
+    const { error: e2 } = await sb.from('students').update({
+      career, semester, period, subjects_note: subjectsText, repeats, repeats_which: repeatsWhich, modality, frequency
+    }).eq('id', s.id);
+    if(e1 || e2){ msg('student-info-msg', 'Hubo un problema guardando: '+((e1&&e1.message)||(e2&&e2.message)), true); return; }
+    Object.assign(s, { name, email, career, semester, period, subjects:subjectsText, repeats, repeatsWhich, modality, frequency });
+    state.editingStudentInfo = false;
+    msg('student-info-msg','Información actualizada.'); setTimeout(render, 400);
+  });
+  document.querySelectorAll('.sem-edit-select').forEach(sel=>sel.onchange=async ()=>{
+    const id = state.tutorStudentId;
+    const area = decodeURIComponent(sel.dataset.semArea);
+    state.data.semaphore[id][area] = sel.value;
+    await sb.from('students').update({ semaphore: state.data.semaphore[id] }).eq('id', id);
+  });
+  on('save-tutor-account', async ()=>{
+    const name = val('cta-name'), email = val('cta-email'), password = val('cta-password');
+    if(!name || !email){ msg('cuenta-msg','Completa al menos el nombre y el correo.', true); return; }
+    const { data: userData } = await sb.auth.getUser();
+    const user = userData && userData.user;
+    if(!user){ msg('cuenta-msg','Tu sesión expiró, vuelve a iniciar sesión.', true); return; }
+    const { error: profErr } = await sb.from('profiles').update({ name, email }).eq('id', user.id);
+    if(profErr){ msg('cuenta-msg','No se pudo guardar: '+profErr.message, true); return; }
+    const authUpdates = {};
+    if(email && email.toLowerCase() !== (user.email||'').toLowerCase()) authUpdates.email = email;
+    if(password) authUpdates.password = password;
+    if(Object.keys(authUpdates).length){
+      const { error: authErr } = await sb.auth.updateUser(authUpdates);
+      if(authErr){ msg('cuenta-msg','Los datos se guardaron, pero hubo un problema actualizando el acceso: '+authErr.message, true); return; }
+    }
+    state.data.accounts.tutor.name = name;
+    state.data.accounts.tutor.email = email;
+    msg('cuenta-msg','Datos guardados.'); setTimeout(render, 400);
+  });
+  on('add-student-btn', ()=>{ state.showAddStudent = !state.showAddStudent; render(); });
+  onChange('current-week-select', async (e)=>{
+    const id = state.tutorStudentId;
+    const week = parseInt(e.target.value);
+    state.data.currentWeek[id] = week;
+    await sb.from('students').update({ current_week: week }).eq('id', id);
+    render();
+  });
+
+  // generic file box: click box -> open picker; show chosen filename(s)
+  document.querySelectorAll('.filebox').forEach(box=>{
+    const inp = box.querySelector('input[type=file]');
+    const fname = box.querySelector('.fname');
+    if(!inp) return;
+    box.onclick = ()=> inp.click();
+    inp.onchange = ()=>{
+      if(!fname) return;
+      const files = Array.from(inp.files || []);
+      if(!files.length){ fname.textContent = ''; return; }
+      if(files.length===1){
+        const f = files[0];
+        fname.textContent = f.size > 5000000 ? `${f.name} (muy grande, máx 5 MB)` : f.name;
+      } else {
+        const tooBig = files.filter(f=>f.size>5000000).length;
+        fname.textContent = `${files.length} archivos seleccionados` + (tooBig ? ` (${tooBig} muy grandes, máx 5 MB c/u)` : '');
+      }
+    };
+  });
+
+  on('save-student', async ()=>{
+    const name=val('ns-name'), career=val('ns-career'), email=val('ns-email'), password=val('ns-password'), semester=val('ns-semester'), subjects=val('ns-subjects'),
+      modality=val('ns-modality'), frequency=val('ns-frequency'), repeat=val('ns-repeat'), repeatWhich=val('ns-repeat-which'), period=val('ns-period');
+    if(!name || !email || !password){ msg('student-msg','Completa al menos nombre, correo y contraseña.', true); return; }
+    msg('student-msg','Creando cuenta...');
+    const { data: sessionData } = await sb.auth.getSession();
+    const token = sessionData && sessionData.session && sessionData.session.access_token;
+    if(!token){ msg('student-msg','Tu sesión expiró, vuelve a iniciar sesión.', true); return; }
+
+    let result;
+    try{
+      const resp = await fetch(`${SUPABASE_URL}/functions/v1/create-student`, {
+        method: 'POST',
+        headers: { 'Content-Type':'application/json', 'Authorization': `Bearer ${token}` },
+        body: JSON.stringify({ name, email, password, career, semester, subjects, modality: modality||'Virtual',
+          frequency: frequency||'Por definir', repeats: repeat||'No', repeatsWhich: repeatWhich||'', period: period||suggestedPeriod() })
+      });
+      result = await resp.json();
+      if(!resp.ok){ msg('student-msg','No se pudo crear: '+(result.error || resp.status), true); return; }
+    }catch(e){ msg('student-msg','No se pudo crear: '+e.message, true); return; }
+
+    if(email) await logEmail(email, `Bienvenida al programa de tutoría par - PeerUp`, welcomeEmailBody({name}));
+
+    state.data.students = await sbFetchAllStudents();
+    state.data.students.forEach(s=>ensureStudentBuckets(s.id));
+    state.tutorStudentId = result.id; state.showAddStudent = false; state.tab = 'inicio';
+    await loadStudentWorkspace(result.id);
+    render();
+  });
+
+  on('save-session', async ()=>{
+    const id = state.tutorStudentId;
+    const date=val('s-date'), topic=val('s-topic'), before=val('s-before'), during=val('s-during'), agreement=val('s-agreement'), area=val('s-area'), sem=val('s-semaphore');
+    if(!topic || !date){ msg('session-msg','Completa al menos fecha y tema.', true); return; }
+    const photoInput = document.getElementById('s-photo-file');
+    let photoName=null, storagePath=null;
+    const pf = photoInput && photoInput.files[0];
+    if(pf){
+      if(pf.size>5000000){ msg('session-msg','La foto pesa más de 5 MB.', true); return; }
+      photoName = pf.name;
+      storagePath = `${id}/sesiones/${Date.now()}-${photoName}`;
+      msg('session-msg','Subiendo foto...');
+      const { error: upErr } = await sb.storage.from('peerup-files').upload(storagePath, pf);
+      if(upErr){ msg('session-msg','No se pudo subir la foto: '+upErr.message, true); return; }
+    }
+    const { data: userData } = await sb.auth.getUser();
+    const creatorId = userData && userData.user && userData.user.id;
+    const { error } = await sb.from('sessions').insert({
+      student_id: id, date, topic, before_text: before, during_text: during, agreement,
+      photo_name: photoName, photo_url: storagePath, created_by: creatorId
+    });
+    if(error){ msg('session-msg','No se pudo guardar: '+error.message, true); return; }
+    if(area){
+      state.data.semaphore[id][area] = sem;
+      await sb.from('students').update({ semaphore: state.data.semaphore[id] }).eq('id', id);
+    }
+    await sbFetchSessions(id);
+    msg('session-msg','Sesión guardada.'); setTimeout(render, 400);
+  });
+
+  on('save-next-session', async ()=>{
+    const id = state.tutorStudentId;
+    const date=val('ns-next-date'), time=val('ns-next-time'), modality=val('ns-next-modality'), note=val('ns-next-note');
+    state.data.nextSession[id] = { date, time, modality, note };
+    const { error } = await sb.from('students').update({
+      next_session_date: date||null, next_session_time: time, next_session_modality: modality, next_session_note: note
+    }).eq('id', id);
+    if(error){ msg('next-session-msg','No se pudo guardar: '+error.message, true); return; }
+    msg('next-session-msg','Próxima sesión guardada.'); setTimeout(render, 400);
+  });
+
+  on('save-objective', async ()=>{
+    const id = state.tutorStudentId;
+    const text=val('o-text'), progress=parseInt(val('o-progress'))||0, status=val('o-status');
+    if(!text){ msg('objective-msg','Escribe la meta primero.', true); return; }
+    state.data.objectives[id].push({ id:Date.now(), text, progress, status });
+    await sset(STORE.objectives, state.data.objectives, true);
+    msg('objective-msg','Objetivo guardado.'); setTimeout(render, 400);
+  });
+
+  on('add-subject-btn', async ()=>{
+    const name = val('subj-name'), modality = val('subj-modality');
+    if(!name){ msg('subject-msg','Escribe el nombre de la materia.', true); return; }
+    const studentId = state.tutorStudentId;
+    const { error } = await sb.from('subjects').insert({ student_id: studentId, name, modality: modality||'Virtual' });
+    if(error){ msg('subject-msg','No se pudo guardar: '+error.message, true); return; }
+    await sbFetchSubjectsAndFiles(studentId);
+    render();
+  });
+
+  on('add-post-btn', async ()=>{
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const text = val('post-text');
+    if(!text){ msg('post-msg','Escribe algo primero.', true); return; }
+    const stu = currentStudentFor(studentId);
+    const author = state.role==='student' ? (stu?.name || 'Estudiante') : tutorFirstName();
+    const { data: userData } = await sb.auth.getUser();
+    const authorId = userData && userData.user && userData.user.id;
+    const { error } = await sb.from('posts').insert({ student_id: studentId, author_id: authorId, author_name: author, text });
+    if(error){ msg('post-msg','No se pudo publicar: '+error.message, true); return; }
+    await sbFetchPosts(studentId);
+    if(state.role==='student'){
+      const tutorEmail = await sbGetTutorEmail();
+      if(tutorEmail){
+        await logEmail(tutorEmail, `${stu ? stu.name : 'Un estudiante'} publicó en el tablón`,
+          tablonPostEmailBody({ studentName: stu ? stu.name : 'Un estudiante', text }));
+      }
+    } else if(stu && stu.email){
+      await logEmail(stu.email, `${tutorFirstName()} publicó en tu tablón`,
+        tutorPostToStudentEmailBody({ studentFirstName: stu.name.split(' ')[0], text }));
+    }
+    msg('post-msg','Publicado.'); setTimeout(render, 400);
+  });
+
+  document.querySelectorAll('[data-add-comment]').forEach(b=>b.onclick=async ()=>{
+    const postId = b.dataset.addComment;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const input = document.getElementById(`comment-input-${postId}`);
+    const text = input ? input.value.trim() : '';
+    if(!text) return;
+    const stu = currentStudentFor(studentId);
+    const author = state.role==='student' ? (stu?.name || 'Estudiante') : tutorFirstName();
+    const { data: userData } = await sb.auth.getUser();
+    const authorId = userData && userData.user && userData.user.id;
+    const { error } = await sb.from('post_comments').insert({ post_id: postId, author_id: authorId, author_name: author, text });
+    if(error){ alert('No se pudo comentar: '+error.message); return; }
+    await sbFetchPosts(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-kebab-toggle]').forEach(b=>b.onclick=(e)=>{
+    e.stopPropagation();
+    const key = b.dataset.kebabToggle;
+    document.querySelectorAll('.kebab-menu').forEach(m=>{ if(m.id !== 'kebab-'+key) m.classList.remove('open'); });
+    const menu = document.getElementById('kebab-'+key);
+    if(menu) menu.classList.toggle('open');
+  });
+  document.body.onclick = ()=>{ document.querySelectorAll('.kebab-menu').forEach(m=>m.classList.remove('open')); };
+
+  document.querySelectorAll('[data-edit-post]').forEach(b=>b.onclick=()=>{ state.editingPostId = b.dataset.editPost; render(); });
+  document.querySelectorAll('[data-cancel-post-edit]').forEach(b=>b.onclick=()=>{ state.editingPostId = null; render(); });
+  document.querySelectorAll('[data-save-post-edit]').forEach(b=>b.onclick=async ()=>{
+    const postId = b.dataset.savePostEdit;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const input = document.getElementById(`edit-post-text-${postId}`);
+    const text = input ? input.value.trim() : '';
+    if(!text) return;
+    const { error } = await sb.from('posts').update({ text }).eq('id', postId);
+    if(error){ alert('No se pudo guardar: '+error.message); return; }
+    state.editingPostId = null;
+    await sbFetchPosts(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-edit-comment]').forEach(b=>b.onclick=()=>{ state.editingCommentId = b.dataset.editComment; render(); });
+  document.querySelectorAll('[data-cancel-comment-edit]').forEach(b=>b.onclick=()=>{ state.editingCommentId = null; render(); });
+  document.querySelectorAll('[data-save-comment-edit]').forEach(b=>b.onclick=async ()=>{
+    const commentId = b.dataset.saveCommentEdit;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const input = document.getElementById(`edit-comment-text-${commentId}`);
+    const text = input ? input.value.trim() : '';
+    if(!text) return;
+    const { error } = await sb.from('post_comments').update({ text }).eq('id', commentId);
+    if(error){ alert('No se pudo guardar: '+error.message); return; }
+    state.editingCommentId = null;
+    await sbFetchPosts(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-del-post]').forEach(b=>b.onclick=async ()=>{
+    const postId = b.dataset.delPost;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    if(!confirm('¿Eliminar esta publicación y sus comentarios?')) return;
+    const { error } = await sb.from('posts').delete().eq('id', postId);
+    if(error){ alert('No se pudo eliminar: '+error.message); return; }
+    await sbFetchPosts(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-del-comment-item]').forEach(b=>b.onclick=async ()=>{
+    const commentId = b.dataset.delCommentItem;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const { error } = await sb.from('post_comments').delete().eq('id', commentId);
+    if(error){ alert('No se pudo eliminar: '+error.message); return; }
+    await sbFetchPosts(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-del-file]').forEach(b=>b.onclick=async ()=>{
+    const [fileId, storagePath] = b.dataset.delFile.split('|');
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    if(!confirm('¿Eliminar este archivo?')) return;
+    const { error } = await sb.from('subject_files').delete().eq('id', fileId);
+    if(error){ alert('No se pudo eliminar: '+error.message); return; }
+    if(storagePath){ await sb.storage.from('peerup-files').remove([storagePath]); }
+    await sbFetchSubjectsAndFiles(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-add-file-comment]').forEach(b=>b.onclick=async ()=>{
+    const fileId = b.dataset.addFileComment;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const input = document.getElementById(`file-comment-input-${fileId}`);
+    const text = input ? input.value.trim() : '';
+    if(!text) return;
+    const stu = currentStudentFor(studentId);
+    const author = state.role==='student' ? (stu?.name || 'Estudiante') : tutorFirstName();
+    const { data: userData } = await sb.auth.getUser();
+    const authorId = userData && userData.user && userData.user.id;
+    const { error } = await sb.from('file_comments').insert({ file_id: fileId, author_id: authorId, author_name: author, text });
+    if(error){ alert('No se pudo comentar: '+error.message); return; }
+    await sbFetchSubjectsAndFiles(studentId);
+    render();
+  });
+  document.querySelectorAll('[data-edit-file-comment]').forEach(b=>b.onclick=()=>{ state.editingFileCommentId = b.dataset.editFileComment; render(); });
+  document.querySelectorAll('[data-cancel-file-comment-edit]').forEach(b=>b.onclick=()=>{ state.editingFileCommentId = null; render(); });
+  document.querySelectorAll('[data-save-file-comment-edit]').forEach(b=>b.onclick=async ()=>{
+    const commentId = b.dataset.saveFileCommentEdit;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const input = document.getElementById(`edit-file-comment-text-${commentId}`);
+    const text = input ? input.value.trim() : '';
+    if(!text) return;
+    const { error } = await sb.from('file_comments').update({ text }).eq('id', commentId);
+    if(error){ alert('No se pudo guardar: '+error.message); return; }
+    state.editingFileCommentId = null;
+    await sbFetchSubjectsAndFiles(studentId);
+    render();
+  });
+  document.querySelectorAll('[data-del-file-comment]').forEach(b=>b.onclick=async ()=>{
+    const commentId = b.dataset.delFileComment;
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const { error } = await sb.from('file_comments').delete().eq('id', commentId);
+    if(error){ alert('No se pudo eliminar: '+error.message); return; }
+    await sbFetchSubjectsAndFiles(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-del-subject]').forEach(b=>b.onclick=async ()=>{
+    const subjId = b.dataset.delSubject, studentId = state.tutorStudentId;
+    if(!confirm('¿Eliminar esta materia y todos sus archivos?')) return;
+    await removeStorageFolder(`${studentId}/materias/${subjId}`);
+    const { error } = await sb.from('subjects').delete().eq('id', subjId);
+    if(error){ alert('No se pudo eliminar: '+error.message); return; }
+    await sbFetchSubjectsAndFiles(studentId);
+    render();
+  });
+
+  document.querySelectorAll('[data-upload-rda]').forEach(b=>b.onclick=async ()=>{
+    const [subjId, rdaKey] = b.dataset.uploadRda.split('|');
+    const studentId = state.role==='student' ? state.studentLoggedInId : state.tutorStudentId;
+    const title = val(`rf-title-${subjId}`);
+    const note = val(`rf-note-${subjId}`);
+    const fileInput = document.getElementById(`rf-file-${subjId}`);
+    if(!title){ msg(`rf-msg-${subjId}`,'Ponle un título.', true); return; }
+
+    const { data: userData } = await sb.auth.getUser();
+    const uploaderId = userData && userData.user && userData.user.id;
+    const rdaNum = parseInt(rdaKey.replace('rda',''), 10);
+
+    const files = fileInput && fileInput.files && fileInput.files.length ? Array.from(fileInput.files) : [null];
+    let uploadedCount = 0;
+
+    for(let i=0; i<files.length; i++){
+      const f = files[i];
+      let fileName=null, storagePath=null;
+      if(f){
+        if(f.size>5000000){ msg(`rf-msg-${subjId}`, `"${f.name}" pesa más de 5 MB, se omitió.`, true); continue; }
+        fileName = f.name;
+        storagePath = `${studentId}/materias/${subjId}/${rdaNum}/${Date.now()}-${i}-${fileName}`;
+        msg(`rf-msg-${subjId}`, files.length>1 ? `Subiendo archivo ${i+1} de ${files.length}...` : 'Subiendo archivo...');
+        const { error: upErr } = await sb.storage.from('peerup-files').upload(storagePath, f);
+        if(upErr){ msg(`rf-msg-${subjId}`,`No se pudo subir "${f.name}": `+upErr.message, true); continue; }
+      }
+
+      const itemTitle = (files.length > 1 && fileName) ? `${title} — ${fileName}` : title;
+      const { error } = await sb.from('subject_files').insert({
+        subject_id: subjId, rda: rdaNum, title: itemTitle, note, file_name: fileName, file_url: storagePath, uploaded_by: uploaderId
+      });
+      if(error){ msg(`rf-msg-${subjId}`,'No se pudo guardar: '+error.message, true); continue; }
+      uploadedCount++;
+    }
+
+    await sbFetchSubjectsAndFiles(studentId);
+    const stu = currentStudentFor(studentId);
+    const subj = (state.data.subjects[studentId]||[]).find(x=>x.id===subjId);
+    if(state.role==='student'){
+      const tutorEmail = await sbGetTutorEmail();
+      if(tutorEmail){
+        await logEmail(tutorEmail, `${stu ? stu.name : 'Un estudiante'} subió algo en PeerUp`,
+          materialUploadEmailBody({ studentName: stu ? stu.name : 'Un estudiante', subjectName: subj ? subj.name : 'una materia', rda: rdaNum, title, note }));
+      }
+    } else if(stu && stu.email){
+      await logEmail(stu.email, `${tutorFirstName()} subió un material nuevo`,
+        tutorMaterialEmailBody({ studentFirstName: stu.name.split(' ')[0], subjectName: subj ? subj.name : 'una materia', rda: rdaNum, title, note }));
+    }
+    if(uploadedCount===0){ msg(`rf-msg-${subjId}`,'No se pudo subir nada, revisa los mensajes de arriba.', true); return; }
+    msg(`rf-msg-${subjId}`, uploadedCount>1 ? `${uploadedCount} archivos subidos correctamente.` : 'Subido correctamente.');
+    setTimeout(render, 500);
+  });
+
+  on('save-semaphore', async ()=>{
+    const id = state.tutorStudentId; const area=val('sem-area'), status=val('sem-status');
+    if(!area){ msg('semaphore-msg','Escribe un área.', true); return; }
+    state.data.semaphore[id][area]=status;
+    const { error } = await sb.from('students').update({ semaphore: state.data.semaphore[id] }).eq('id', id);
+    if(error){ msg('semaphore-msg','No se pudo guardar: '+error.message, true); return; }
+    msg('semaphore-msg','Actualizado.'); setTimeout(render, 400);
+  });
+
+  on('send-manual-mail', async ()=>{
+    const to = val('mail-to'), subject = val('mail-subject'), body = val('mail-body');
+    if(!to || !subject || !body){ msg('mail-msg','Completa para, asunto y mensaje.', true); return; }
+    await logEmail(to, subject, body);
+    msg('mail-msg', emailjsConfigured() ? 'Enviado.' : 'Añadido al correo saliente.'); setTimeout(render, 500);
+  });
+  document.querySelectorAll('[data-copy-mail]').forEach(b=>b.onclick=()=>{
+    const e = (state.data.emailLog||[]).find(x=>x.id===b.dataset.copyMail);
+    if(!e) return;
+    const text = `Para: ${e.to}\nAsunto: ${e.subject}\n\n${e.body}`;
+    navigator.clipboard && navigator.clipboard.writeText(text).then(()=>{ b.textContent='Copiado'; setTimeout(()=>{ b.textContent='Copiar'; },1500); });
+  });
+
+  on('clear-email-log', async ()=>{
+    if(!confirm('¿Vaciar todo el historial de correos? Esto no borra ni cancela ningún correo ya enviado, solo limpia esta lista.')) return;
+    state.data.emailLog = [];
+    await sset(STORE.emailLog, state.data.emailLog, true);
+    render();
+  });
+
+  on('save-emailjs-config', async ()=>{
+    const publicKey = val('ej-public'), serviceId = val('ej-service'), templateId = val('ej-template');
+    if(!publicKey || !serviceId || !templateId){ msg('emailjs-msg','Completa los tres campos.', true); return; }
+    state.data.emailjsConfig = { publicKey, serviceId, templateId };
+    const error = await sbSaveAppSettings(state.data.emailjsConfig);
+    if(error){ msg('emailjs-msg','No se pudo guardar: '+error.message, true); return; }
+    emailjsReady = false; ensureEmailjsInit();
+    msg('emailjs-msg','Conexión guardada.'); setTimeout(render, 500);
+  });
+
+  on('test-emailjs-config', async ()=>{
+    const publicKey = val('ej-public'), serviceId = val('ej-service'), templateId = val('ej-template');
+    if(!publicKey || !serviceId || !templateId){ msg('emailjs-msg','Completa los tres campos primero.', true); return; }
+    state.data.emailjsConfig = { publicKey, serviceId, templateId };
+    await sbSaveAppSettings(state.data.emailjsConfig);
+    emailjsReady = false; ensureEmailjsInit();
+    const myEmail = await sbGetTutorEmail();
+    msg('emailjs-msg','Enviando correo de prueba…');
+    const result = await sendViaEmailjs(myEmail, 'Correo de prueba · PeerUp', 'Este es un correo de prueba: si llegó a la bandeja de entrada, EmailJS quedó conectado correctamente.');
+    msg('emailjs-msg', result.ok ? `Prueba enviada a ${myEmail}. Puede revisarse la bandeja de entrada (y spam).` : 'No se pudo enviar: conviene verificar que el Service ID y Template ID sean correctos.', !result.ok);
+  });
+
+  on('save-note', async ()=>{
+    const id = state.tutorStudentId; const text=val('n-text');
+    if(!text){ msg('note-msg','Escribe algo primero.', true); return; }
+    const { error } = await sb.from('tutor_notes').insert({ student_id: id, text });
+    if(error){ msg('note-msg','No se pudo guardar: '+error.message, true); return; }
+    state.data.notes[id].push(text);
+    msg('note-msg','Nota guardada.'); setTimeout(render, 400);
+  });
+
+  /* ---- plan editing ---- */
+  on('edit-plan', ()=>{ state.planEditing = true; render(); });
+  on('cancel-plan-edit', ()=>{ state.planEditing = false; render(); });
+  on('add-plan-block', ()=>{
+    const id = state.tutorStudentId;
+    state.data.plan[id] = state.data.plan[id] || [];
+    state.data.plan[id].push({ id:'b'+Date.now(), label:'Nuevo bloque', text:'' });
+    render();
+  });
+  document.querySelectorAll('[data-del-plan-block]').forEach(b=>b.onclick=()=>{
+    const idx = parseInt(b.dataset.delPlanBlock);
+    const id = state.tutorStudentId;
+    state.data.plan[id].splice(idx,1);
+    render();
+  });
+  on('save-plan', async ()=>{
+    const id = state.tutorStudentId;
+    const wrap = document.getElementById('plan-blocks-edit');
+    let blocks = state.data.plan[id] || [];
+    if(wrap){
+      blocks = [];
+      wrap.querySelectorAll('.plan-block').forEach(row=>{
+        const label = row.querySelector('.plan-label-input').value.trim();
+        const text = row.querySelector('.plan-text-input').value.trim();
+        blocks.push({ id:'b'+Date.now()+Math.random().toString(36).slice(2,6), label: label||'Sin título', text });
+      });
+    }
+    const { error } = await sb.from('students').update({ plan: blocks }).eq('id', id);
+    if(error){ msg('plan-msg','No se pudo guardar: '+error.message, true); return; }
+    state.data.plan[id] = blocks;
+    state.planEditing = false;
+    msg('plan-msg','Plan guardado.'); render();
+  });
+}
+
+function val(id){ const el = document.getElementById(id); return el ? el.value.trim() : ''; }
+function msg(id, text, isError){ const el = document.getElementById(id); if(el){ el.textContent = text; el.style.color = isError ? '#C23B3B' : '#1E7A57'; } }
+
+(async function init(){
+  await loadAll();
+  const isPasswordRecovery = window.location.hash.includes('type=recovery');
+  if(isPasswordRecovery){ render(); return; }
+  const { data: sessionData } = await sb.auth.getSession();
+  const session = sessionData && sessionData.session;
+  if(session && session.user){
+    state.currentUserId = session.user.id;
+    await sbFetchAppSettings();
+    const profile = await sbFetchProfile(session.user.id);
+    if(profile){
+      if(profile.role==='tutor'){
+        state.data.accounts.tutor = { name: profile.name, email: profile.email };
+        state.data.students = await sbFetchAllStudents();
+        state.data.students.forEach(s=>ensureStudentBuckets(s.id));
+        state.loggedIn = true; state.role='tutor'; state.tab='inicio';
+        if(!state.tutorStudentId && state.data.students.length) state.tutorStudentId = state.data.students[0].id;
+        if(state.tutorStudentId) await loadStudentWorkspace(state.tutorStudentId);
+      } else {
+        const studentRow = await sbFetchStudentById(session.user.id);
+        ensureStudentBuckets(session.user.id);
+        state.data.students = state.data.students.filter(s=>s.id!==session.user.id).concat(studentRow ? [studentRow] : []);
+        await loadStudentWorkspace(session.user.id);
+        state.loggedIn = true; state.role='student'; state.studentLoggedInId = session.user.id; state.studentTab='stream';
+      }
+    }
+  }
+  render();
+})();
+</script>
+</body>
+</html>
